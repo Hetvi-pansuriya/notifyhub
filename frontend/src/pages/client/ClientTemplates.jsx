@@ -18,7 +18,7 @@ export function ClientTemplates() {
   const [subject, setSubject] = useState('')
   const [body, setBody] = useState('')
   const [sampleDataStr, setSampleDataStr] = useState('{\n  "name": "Aarav",\n  "otp_code": "849201"\n}')
-  
+
   // Preview & feedback
   const [detectedVars, setDetectedVars] = useState([])
   const [previewResult, setPreviewResult] = useState(null)
@@ -263,10 +263,10 @@ export function ClientTemplates() {
       {/* Header matching mockup 03_client_templates.png */}
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '16px' }}>
         <div>
-          <h1 style={{ fontSize: '24px', fontWeight: 700, color: '#ffffff', letterSpacing: '-0.02em', margin: 0 }}>
+          <h1 style={{ fontSize: '24px', fontWeight: 700, color: '#EAE9DE', letterSpacing: '-0.02em', margin: 0 }}>
             Templates
           </h1>
-          <p style={{ fontSize: '13px', color: 'var(--text-muted, #585f73)', margin: '4px 0 0 0' }}>
+          <p style={{ fontSize: '13px', color: 'var(--text-muted, #929283)', margin: '4px 0 0 0' }}>
             Write your emails once. We fill in the details every time.
           </p>
         </div>
@@ -280,23 +280,6 @@ export function ClientTemplates() {
         </button>
       </div>
 
-      {/* Workflow Explanation Banner */}
-      <div
-        style={{
-          backgroundColor: 'var(--bg-surface-elevated, #18181a)',
-          border: '1px solid var(--border-subtle, #232325)',
-          borderRadius: '12px',
-          padding: '14px 18px',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'space-between',
-          gap: '16px',
-        }}
-      >
-        <div style={{ fontSize: '13px', color: 'var(--text-secondary, #9a9a9f)', lineHeight: '1.5' }}>
-          <strong style={{ color: 'var(--text-main, #ececec)' }}>How templates work:</strong> Your client application sends transactional emails by calling <code style={{ color: '#60a5fa', backgroundColor: '#141416', padding: '2px 6px', borderRadius: '4px' }}>POST /api/events</code> with an event type (e.g. <code style={{ color: '#60a5fa' }}>otp</code>, <code style={{ color: '#60a5fa' }}>report_email</code>). NotifyHub automatically renders the <span style={{ color: '#10b981', fontWeight: 600 }}>Active</span> template with the recipient's variables. You do not need to change code on your server when updating templates here.
-        </div>
-      </div>
 
       {loading ? (
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '24px' }}>
@@ -311,8 +294,8 @@ export function ClientTemplates() {
           {/* Left Column: Template List */}
           <div
             style={{
-              backgroundColor: 'var(--bg-surface-card, #12141a)',
-              border: '1px solid var(--border-subtle, #1f232f)',
+              backgroundColor: 'var(--bg-surface-card, #11130F)',
+              border: '1px solid var(--border-subtle, #292B23)',
               borderRadius: 'var(--radius-lg, 16px)',
               padding: '20px',
               display: 'flex',
@@ -320,7 +303,7 @@ export function ClientTemplates() {
               gap: '12px',
             }}
           >
-            <div style={{ fontSize: '13px', fontWeight: 600, color: 'var(--text-muted, #585f73)', textTransform: 'uppercase', letterSpacing: '0.05em', marginBottom: '4px' }}>
+            <div style={{ fontSize: '13px', fontWeight: 600, color: 'var(--text-muted, #929283)', textTransform: 'uppercase', letterSpacing: '0.05em', marginBottom: '4px' }}>
               Configured Templates ({templates.length})
             </div>
 
@@ -346,8 +329,8 @@ export function ClientTemplates() {
                   key={tmpl.id}
                   onClick={() => selectTemplateForEdit(tmpl)}
                   style={{
-                    backgroundColor: isSelected ? '#1c1c1f' : 'var(--bg-surface-elevated, #18181a)',
-                    border: `1.5px solid ${isSelected ? '#3b82f6' : 'var(--border-subtle, #232325)'}`,
+                    backgroundColor: isSelected ? '#171A14' : 'var(--bg-surface-elevated, #090A08)',
+                    border: `1.5px solid ${isSelected ? '#A3A66B' : 'var(--border-subtle, #292B23)'}`,
                     borderRadius: '12px',
                     padding: '16px',
                     cursor: 'pointer',
@@ -359,14 +342,14 @@ export function ClientTemplates() {
                 >
                   <div>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                      <span style={{ fontSize: '14.5px', fontWeight: 600, color: '#ffffff' }}>
+                      <span style={{ fontSize: '14.5px', fontWeight: 600, color: '#EAE9DE' }}>
                         {tmpl.event_type}
                       </span>
-                      <span style={{ fontSize: '11px', color: 'var(--text-secondary, #9a9a9f)', backgroundColor: '#1a1a1d', border: '1px solid #232325', padding: '1px 6px', borderRadius: '4px' }}>
+                      <span style={{ fontSize: '11px', color: 'var(--text-secondary, #929283)', backgroundColor: '#11130F', border: '1px solid #292B23', padding: '1px 6px', borderRadius: '4px' }}>
                         v{tmpl.version}
                       </span>
                     </div>
-                    <div style={{ fontSize: '12px', color: 'var(--text-secondary, #9a9a9f)', marginTop: '4px' }}>
+                    <div style={{ fontSize: '12px', color: 'var(--text-secondary, #929283)', marginTop: '4px' }}>
                       {subtext}
                     </div>
                   </div>
@@ -378,8 +361,8 @@ export function ClientTemplates() {
                         fontWeight: 600,
                         padding: '3px 9px',
                         borderRadius: '9999px',
-                        backgroundColor: isActive ? 'rgba(16, 185, 129, 0.15)' : 'rgba(255, 255, 255, 0.08)',
-                        color: isActive ? '#34d399' : 'var(--text-secondary, #9a9a9f)',
+                        backgroundColor: isActive ? 'rgba(16, 185, 129, 0.15)' : 'rgba(146, 146, 131, 0.14)',
+                        color: isActive ? '#34d399' : 'var(--text-secondary, #929283)',
                       }}
                     >
                       {isActive ? 'Active' : 'Draft'}
@@ -404,8 +387,8 @@ export function ClientTemplates() {
           {/* Right Column: Preview & Live Editor Card matching mockup 03_client_templates.png */}
           <div
             style={{
-              backgroundColor: 'var(--bg-surface-card, #12141a)',
-              border: '1px solid var(--border-subtle, #1f232f)',
+              backgroundColor: 'var(--bg-surface-card, #11130F)',
+              border: '1px solid var(--border-subtle, #292B23)',
               borderRadius: 'var(--radius-lg, 16px)',
               padding: '24px',
               display: 'flex',
@@ -415,16 +398,16 @@ export function ClientTemplates() {
           >
             <div>
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-                <h2 style={{ fontSize: '18px', fontWeight: 700, color: '#ffffff', margin: 0 }}>
+                <h2 style={{ fontSize: '18px', fontWeight: 700, color: '#EAE9DE', margin: 0 }}>
                   Preview
                 </h2>
                 {selectedTemplate && (
-                  <span style={{ fontSize: '12px', color: 'var(--text-secondary, #9a9a9f)' }}>
-                    Editing: <strong style={{ color: '#ffffff' }}>{selectedTemplate.event_type} (v{selectedTemplate.version})</strong>
+                  <span style={{ fontSize: '12px', color: 'var(--text-secondary, #929283)' }}>
+                    Editing: <strong style={{ color: '#EAE9DE' }}>{selectedTemplate.event_type} (v{selectedTemplate.version})</strong>
                   </span>
                 )}
               </div>
-              <p style={{ fontSize: '12.5px', color: 'var(--text-muted, #71717a)', margin: '4px 0 0 0' }}>
+              <p style={{ fontSize: '12.5px', color: 'var(--text-muted, #929283)', margin: '4px 0 0 0' }}>
                 Try a draft with sample data before it goes live.
               </p>
             </div>
@@ -446,7 +429,7 @@ export function ClientTemplates() {
 
             {isCreatingNew && (
               <div>
-                <label style={{ display: 'block', fontSize: '12.5px', fontWeight: 600, color: '#ffffff', marginBottom: '6px' }}>
+                <label style={{ display: 'block', fontSize: '12.5px', fontWeight: 600, color: '#EAE9DE', marginBottom: '6px' }}>
                   Event Type
                 </label>
                 <input
@@ -462,7 +445,7 @@ export function ClientTemplates() {
 
             {/* Subject Input */}
             <div>
-              <label style={{ display: 'block', fontSize: '12.5px', fontWeight: 600, color: '#ffffff', marginBottom: '6px' }}>
+              <label style={{ display: 'block', fontSize: '12.5px', fontWeight: 600, color: '#EAE9DE', marginBottom: '6px' }}>
                 Subject
               </label>
               <input
@@ -477,7 +460,7 @@ export function ClientTemplates() {
 
             {/* Body Textarea */}
             <div>
-              <label style={{ display: 'block', fontSize: '12.5px', fontWeight: 600, color: '#ffffff', marginBottom: '6px' }}>
+              <label style={{ display: 'block', fontSize: '12.5px', fontWeight: 600, color: '#EAE9DE', marginBottom: '6px' }}>
                 Body
               </label>
               <textarea
@@ -492,11 +475,11 @@ export function ClientTemplates() {
             {/* Sample Data JSON Textarea */}
             <div>
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '6px' }}>
-                <label style={{ fontSize: '12.5px', fontWeight: 600, color: '#ffffff' }}>
+                <label style={{ fontSize: '12.5px', fontWeight: 600, color: '#EAE9DE' }}>
                   Sample Data (JSON variables)
                 </label>
                 {detectedVars.length > 0 && (
-                  <span style={{ fontSize: '11px', color: 'var(--text-secondary, #9a9a9f)' }}>
+                  <span style={{ fontSize: '11px', color: 'var(--text-secondary, #929283)' }}>
                     Detected: {detectedVars.map((v) => `{{ ${v} }}`).join(', ')}
                   </span>
                 )}
@@ -513,11 +496,11 @@ export function ClientTemplates() {
             <div
               style={{
                 fontSize: '12.5px',
-                color: previewError ? '#f87171' : 'var(--text-muted, #71717a)',
+                color: previewError ? '#f87171' : 'var(--text-muted, #929283)',
                 padding: '8px 12px',
-                backgroundColor: previewError ? 'rgba(239, 68, 68, 0.08)' : 'var(--bg-surface-elevated, #18181a)',
+                backgroundColor: previewError ? 'rgba(239, 68, 68, 0.08)' : 'var(--bg-surface-elevated, #090A08)',
                 borderRadius: '8px',
-                border: `1px solid ${previewError ? 'rgba(239, 68, 68, 0.25)' : 'var(--border-subtle, #232325)'}`,
+                border: `1px solid ${previewError ? 'rgba(239, 68, 68, 0.25)' : 'var(--border-subtle, #292B23)'}`,
               }}
             >
               {previewError ? (
@@ -531,8 +514,8 @@ export function ClientTemplates() {
             {showRenderedPreview && previewResult && (
               <div
                 style={{
-                  backgroundColor: '#0f0f11',
-                  border: '1px solid #232325',
+                  backgroundColor: '#090A08',
+                  border: '1px solid #292B23',
                   borderRadius: '10px',
                   padding: '16px',
                   display: 'flex',
@@ -544,17 +527,17 @@ export function ClientTemplates() {
                   ✓ Live Rendered Email Output
                 </div>
                 <div>
-                  <span style={{ fontSize: '11.5px', color: 'var(--text-secondary, #9a9a9f)' }}>Subject: </span>
-                  <strong style={{ fontSize: '13px', color: '#ffffff' }}>{previewResult.rendered_subject}</strong>
+                  <span style={{ fontSize: '11.5px', color: 'var(--text-secondary, #929283)' }}>Subject: </span>
+                  <strong style={{ fontSize: '13px', color: '#EAE9DE' }}>{previewResult.rendered_subject}</strong>
                 </div>
                 <div
                   style={{
-                    backgroundColor: '#141415',
-                    border: '1px solid #232325',
+                    backgroundColor: '#11130F',
+                    border: '1px solid #292B23',
                     borderRadius: '8px',
                     padding: '12px',
                     fontSize: '12.5px',
-                    color: '#e2e8f0',
+                    color: '#EAE9DE',
                     whiteSpace: 'pre-wrap',
                     lineHeight: '1.5',
                   }}

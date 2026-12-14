@@ -114,10 +114,10 @@ export function ClientUsage({ clientId = null, onNavigateToPlans }) {
       {/* Header with Range Picker */}
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '16px' }}>
         <div>
-          <h1 style={{ fontSize: '22px', fontWeight: 700, color: '#ffffff', letterSpacing: '-0.02em', margin: 0 }}>
+          <h1 style={{ fontSize: '22px', fontWeight: 700, color: '#EAE9DE', letterSpacing: '-0.02em', margin: 0 }}>
             Usage & Analytics
           </h1>
-          <p style={{ fontSize: '13px', color: 'var(--text-muted, #585f73)', margin: '4px 0 0 0' }}>
+          <p style={{ fontSize: '13px', color: 'var(--text-muted, #929283)', margin: '4px 0 0 0' }}>
             Telemetry metrics aligned to your local timezone ({userTimezone})
           </p>
         </div>
@@ -164,26 +164,26 @@ export function ClientUsage({ clientId = null, onNavigateToPlans }) {
           {/* Monthly Plan Usage Meter Card */}
           <div
             style={{
-              backgroundColor: 'var(--bg-surface-card, #12141a)',
-              border: '1px solid var(--border-subtle, #1f232f)',
+              backgroundColor: 'var(--bg-surface-card, #11130F)',
+              border: '1px solid var(--border-subtle, #292B23)',
               borderRadius: 'var(--radius-lg, 16px)',
               padding: '24px',
             }}
           >
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '12px' }}>
               <div>
-                <div style={{ fontSize: '15px', fontWeight: 600, color: '#ffffff' }}>
+                <div style={{ fontSize: '15px', fontWeight: 600, color: '#EAE9DE' }}>
                   Monthly Plan Quota ({planInfo.name})
                 </div>
-                <div style={{ fontSize: '12.5px', color: 'var(--text-muted, #585f73)', marginTop: '2px' }}>
+                <div style={{ fontSize: '12.5px', color: 'var(--text-muted, #929283)', marginTop: '2px' }}>
                   {sentMonth.toLocaleString()} of {monthlyLimit.toLocaleString()} monthly emails used ({pct}%)
                 </div>
               </div>
               <div style={{ textAlign: 'right' }}>
-                <span style={{ fontSize: '13px', fontWeight: 600, color: '#ffffff' }}>
+                <span style={{ fontSize: '13px', fontWeight: 600, color: '#EAE9DE' }}>
                   {remaining.toLocaleString()}
                 </span>
-                <span style={{ fontSize: '12px', color: 'var(--text-muted, #585f73)', marginLeft: '4px' }}>
+                <span style={{ fontSize: '12px', color: 'var(--text-muted, #929283)', marginLeft: '4px' }}>
                   remaining
                 </span>
               </div>
@@ -194,7 +194,7 @@ export function ClientUsage({ clientId = null, onNavigateToPlans }) {
               style={{
                 width: '100%',
                 height: '8px',
-                backgroundColor: '#1f1f23',
+                backgroundColor: '#292B23',
                 borderRadius: '9999px',
                 overflow: 'hidden',
               }}
@@ -203,7 +203,7 @@ export function ClientUsage({ clientId = null, onNavigateToPlans }) {
                 style={{
                   width: `${pct}%`,
                   height: '100%',
-                  backgroundColor: pct > 90 ? '#ef4444' : pct > 75 ? '#f59e0b' : '#3b82f6',
+                  backgroundColor: pct > 90 ? '#ef4444' : pct > 75 ? '#f59e0b' : '#A3A66B',
                   borderRadius: '9999px',
                   transition: 'width 0.3s ease',
                 }}
@@ -214,18 +214,18 @@ export function ClientUsage({ clientId = null, onNavigateToPlans }) {
           {/* Emails Sent BarChart Card */}
           <div
             style={{
-              backgroundColor: 'var(--bg-surface-card, #12141a)',
-              border: '1px solid var(--border-subtle, #1f232f)',
+              backgroundColor: 'var(--bg-surface-card, #11130F)',
+              border: '1px solid var(--border-subtle, #292B23)',
               borderRadius: 'var(--radius-lg, 16px)',
               padding: '24px',
             }}
           >
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '16px' }}>
               <div>
-                <h2 style={{ fontSize: '15px', fontWeight: 600, color: '#ffffff', margin: 0 }}>
+                <h2 style={{ fontSize: '15px', fontWeight: 600, color: '#EAE9DE', margin: 0 }}>
                   Emails Sent
                 </h2>
-                <p style={{ fontSize: '12px', color: 'var(--text-muted, #585f73)', margin: '2px 0 0 0' }}>
+                <p style={{ fontSize: '12px', color: 'var(--text-muted, #929283)', margin: '2px 0 0 0' }}>
                   Dispatched volume grouped by {range.bucket} ({range.label})
                 </p>
               </div>
@@ -234,7 +234,7 @@ export function ClientUsage({ clientId = null, onNavigateToPlans }) {
             <BarChart
               data={seriesData}
               height={220}
-              barColor="#3b82f6"
+              barColor="#A3A66B"
               unit="emails"
               emptyMessage="No emails were dispatched during this period."
             />
@@ -243,18 +243,18 @@ export function ClientUsage({ clientId = null, onNavigateToPlans }) {
           {/* Rate Limit & Throttle Chart Card */}
           <div
             style={{
-              backgroundColor: 'var(--bg-surface-card, #12141a)',
-              border: '1px solid var(--border-subtle, #1f232f)',
+              backgroundColor: 'var(--bg-surface-card, #11130F)',
+              border: '1px solid var(--border-subtle, #292B23)',
               borderRadius: 'var(--radius-lg, 16px)',
               padding: '24px',
             }}
           >
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '16px' }}>
               <div>
-                <h2 style={{ fontSize: '15px', fontWeight: 600, color: '#ffffff', margin: 0 }}>
+                <h2 style={{ fontSize: '15px', fontWeight: 600, color: '#EAE9DE', margin: 0 }}>
                   Rate Limiting & Throttle Activity
                 </h2>
-                <p style={{ fontSize: '12px', color: 'var(--text-muted, #585f73)', margin: '2px 0 0 0' }}>
+                <p style={{ fontSize: '12px', color: 'var(--text-muted, #929283)', margin: '2px 0 0 0' }}>
                   Peak intake req/sec vs configured limit ({planInfo.rate_limit_per_sec || (rateData?.[0]?.rate_limit) || 50}/s). Red markers indicate 429 rejections.
                 </p>
               </div>

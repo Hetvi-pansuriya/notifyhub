@@ -1,13 +1,17 @@
 :root {
-  --color-page: #0b0b0c;
-  --color-card: #141415;
-  --color-card-hover: #19191b;
-  --color-sidebar: #0f0f10;
-  --color-border: #232325;
-  --color-border-subtle: #1c1c1e;
-  --color-text: #ececec;
-  --color-muted: #9a9a9f;
-  
+  --color-page: #000000;
+  --color-surface: #090A08;
+  --color-card: #11130F;
+  --color-card-hover: #171A14;
+  --color-sidebar: #090A08;
+  --color-border: #292B23;
+  --color-border-subtle: #292B23;
+  --color-text: #EAE9DE;
+  --color-muted: #929283;
+  --color-accent: #A3A66B;
+  --color-accent-hover: #B4B77C;
+  --color-accent-bg: rgba(163, 166, 107, 0.14);
+
   /* Status accent colors only */
   --color-green: #4ade80;
   --color-green-bg: rgba(74, 222, 128, 0.12);
@@ -15,8 +19,8 @@
   --color-red-bg: rgba(248, 113, 113, 0.12);
   --color-amber: #fbbf24;
   --color-amber-bg: rgba(251, 191, 36, 0.12);
-  --color-grey: #85858b;
-  --color-grey-bg: rgba(133, 133, 139, 0.14);
+  --color-grey: #929283;
+  --color-grey-bg: rgba(146, 146, 131, 0.14);
 
   /* Radii */
   --radius-card: 18px;

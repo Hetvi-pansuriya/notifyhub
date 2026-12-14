@@ -140,10 +140,10 @@ export function AdminPlans() {
       {/* Header matching mockup 12_admin_plans.png */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '16px' }}>
         <div>
-          <h1 style={{ fontSize: '24px', fontWeight: 700, color: '#ffffff', letterSpacing: '-0.02em', margin: 0 }}>
+          <h1 style={{ fontSize: '24px', fontWeight: 700, color: '#EAE9DE', letterSpacing: '-0.02em', margin: 0 }}>
             Plans
           </h1>
-          <p style={{ fontSize: '14px', color: 'var(--text-secondary, #8c93a7)', margin: '6px 0 0 0' }}>
+          <p style={{ fontSize: '14px', color: 'var(--text-secondary, #929283)', margin: '6px 0 0 0' }}>
             The subscription plans NotifyHub offers.
           </p>
         </div>
@@ -151,8 +151,8 @@ export function AdminPlans() {
           type="button"
           onClick={() => handleOpenModal()}
           style={{
-            backgroundColor: '#ffffff',
-            color: '#0a0d14',
+            backgroundColor: '#A3A66B',
+            color: '#000000',
             border: 'none',
             borderRadius: '9999px',
             padding: '8px 20px',
@@ -184,8 +184,8 @@ export function AdminPlans() {
               <div
                 key={p.id}
                 style={{
-                  backgroundColor: 'var(--bg-surface-card, #12141a)',
-                  border: '1px solid var(--border-subtle, #1f232f)',
+                  backgroundColor: 'var(--bg-surface-card, #11130F)',
+                  border: '1px solid var(--border-subtle, #292B23)',
                   borderRadius: '16px',
                   padding: '24px',
                   display: 'flex',
@@ -197,16 +197,16 @@ export function AdminPlans() {
                 <div>
                   {/* Card Title & Edit button */}
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '16px' }}>
-                    <h3 style={{ fontSize: '17px', fontWeight: 600, color: '#ffffff', margin: 0 }}>
+                    <h3 style={{ fontSize: '17px', fontWeight: 600, color: '#EAE9DE', margin: 0 }}>
                       {p.name}
                     </h3>
                     <button
                       type="button"
                       onClick={() => handleOpenModal(p)}
                       style={{
-                        backgroundColor: '#18181a',
-                        color: '#d1d5db',
-                        border: '1px solid #232325',
+                        backgroundColor: '#090A08',
+                        color: '#EAE9DE',
+                        border: '1px solid #292B23',
                         borderRadius: '8px',
                         padding: '4px 14px',
                         fontSize: '12px',
@@ -220,16 +220,16 @@ export function AdminPlans() {
 
                   {/* Price */}
                   <div style={{ marginBottom: '24px' }}>
-                    <span style={{ fontSize: '28px', fontWeight: 700, color: '#ffffff', letterSpacing: '-0.02em' }}>
+                    <span style={{ fontSize: '28px', fontWeight: 700, color: '#EAE9DE', letterSpacing: '-0.02em' }}>
                       ₹{price}
                     </span>
-                    <span style={{ fontSize: '13px', color: 'var(--text-secondary, #8c93a7)', marginLeft: '4px' }}>
+                    <span style={{ fontSize: '13px', color: 'var(--text-secondary, #929283)', marginLeft: '4px' }}>
                       /month
                     </span>
                   </div>
 
                   {/* Features list */}
-                  <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', fontSize: '13px', color: 'var(--text-secondary, #9aa1b5)' }}>
+                  <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', fontSize: '13px', color: 'var(--text-secondary, #929283)' }}>
                     <div>{(p.monthly_email_limit || 0).toLocaleString()} emails a month</div>
                     <div>{p.rate_limit_per_second || p.rate_limit_per_sec || 50} requests per second</div>
                     <div>Unlimited templates</div>
@@ -237,7 +237,7 @@ export function AdminPlans() {
                 </div>
 
                 {/* Clients count at bottom */}
-                <div style={{ marginTop: '24px', paddingTop: '16px', borderTop: '1px solid var(--border-subtle, #1f232f)', fontSize: '12px', color: 'var(--text-muted, #64748b)' }}>
+                <div style={{ marginTop: '24px', paddingTop: '16px', borderTop: '1px solid var(--border-subtle, #292B23)', fontSize: '12px', color: 'var(--text-muted, #929283)' }}>
                   {p.clients_count || 0} client{p.clients_count === 1 ? '' : 's'} on this plan
                 </div>
               </div>
@@ -249,12 +249,12 @@ export function AdminPlans() {
       {/* Footer Notice Banner matching mockup 12_admin_plans.png */}
       <div
         style={{
-          backgroundColor: 'var(--bg-surface-card, #12141a)',
-          border: '1px solid var(--border-subtle, #1f232f)',
+          backgroundColor: 'var(--bg-surface-card, #11130F)',
+          border: '1px solid var(--border-subtle, #292B23)',
           borderRadius: '12px',
           padding: '16px 20px',
           fontSize: '13px',
-          color: 'var(--text-secondary, #8c93a7)',
+          color: 'var(--text-secondary, #929283)',
         }}
       >
         Changing a plan affects its clients from their next billing date.
@@ -281,18 +281,18 @@ export function AdminPlans() {
         >
           <div
             style={{
-              backgroundColor: 'var(--bg-surface-card, #12141a)',
-              border: '1px solid var(--border-subtle, #1f232f)',
+              backgroundColor: 'var(--bg-surface-card, #11130F)',
+              border: '1px solid var(--border-subtle, #292B23)',
               borderRadius: 'var(--radius-lg, 16px)',
               width: '100%',
               maxWidth: '460px',
               padding: '28px',
-              boxShadow: '0 20px 25px -5px rgba(0, 0, 0, 0.5)',
+              boxShadow: '0 20px 25px -5px rgba(0, 0, 0, 0.75)',
             }}
             onClick={(e) => e.stopPropagation()}
           >
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '20px' }}>
-              <h2 style={{ fontSize: '18px', fontWeight: 700, color: '#ffffff', margin: 0 }}>
+              <h2 style={{ fontSize: '18px', fontWeight: 700, color: '#EAE9DE', margin: 0 }}>
                 {editingPlan ? `Edit ${editingPlan.name}` : 'New Plan'}
               </h2>
               <button
@@ -301,7 +301,7 @@ export function AdminPlans() {
                 style={{
                   background: 'none',
                   border: 'none',
-                  color: 'var(--text-muted, #585f73)',
+                  color: 'var(--text-muted, #929283)',
                   cursor: 'pointer',
                   fontSize: '20px',
                   padding: 0,
@@ -329,7 +329,7 @@ export function AdminPlans() {
 
             <form onSubmit={handleSavePlan} style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
               <div>
-                <label style={{ display: 'block', fontSize: '12px', fontWeight: 600, color: 'var(--text-secondary, #9a9a9f)', marginBottom: '6px' }}>
+                <label style={{ display: 'block', fontSize: '12px', fontWeight: 600, color: 'var(--text-secondary, #929283)', marginBottom: '6px' }}>
                   Plan Name *
                 </label>
                 <input
@@ -338,13 +338,13 @@ export function AdminPlans() {
                   value={name}
                   onChange={(e) => setName(e.target.value)}
                   placeholder="e.g. Starter, Growth, Scale"
-                  style={{ backgroundColor: '#0f0f11', color: 'var(--text-main, #ececec)', border: '1px solid var(--border-input, #232325)' }}
+                  style={{ backgroundColor: '#090A08', color: 'var(--text-main, #EAE9DE)', border: '1px solid var(--border-input, #292B23)' }}
                   required
                 />
               </div>
 
               <div>
-                <label style={{ display: 'block', fontSize: '12px', fontWeight: 600, color: 'var(--text-secondary, #9a9a9f)', marginBottom: '6px' }}>
+                <label style={{ display: 'block', fontSize: '12px', fontWeight: 600, color: 'var(--text-secondary, #929283)', marginBottom: '6px' }}>
                   Monthly Email Limit *
                 </label>
                 <input
@@ -353,13 +353,13 @@ export function AdminPlans() {
                   value={monthlyLimit}
                   onChange={(e) => setMonthlyLimit(e.target.value)}
                   min="1"
-                  style={{ backgroundColor: '#0f0f11', color: 'var(--text-main, #ececec)', border: '1px solid var(--border-input, #232325)' }}
+                  style={{ backgroundColor: '#090A08', color: 'var(--text-main, #EAE9DE)', border: '1px solid var(--border-input, #292B23)' }}
                   required
                 />
               </div>
 
               <div>
-                <label style={{ display: 'block', fontSize: '12px', fontWeight: 600, color: 'var(--text-secondary, #9a9a9f)', marginBottom: '6px' }}>
+                <label style={{ display: 'block', fontSize: '12px', fontWeight: 600, color: 'var(--text-secondary, #929283)', marginBottom: '6px' }}>
                   Daily Safety Limit *
                 </label>
                 <input
@@ -368,13 +368,13 @@ export function AdminPlans() {
                   value={dailyLimit}
                   onChange={(e) => setDailyLimit(e.target.value)}
                   min="1"
-                  style={{ backgroundColor: '#0f0f11', color: 'var(--text-main, #ececec)', border: '1px solid var(--border-input, #232325)' }}
+                  style={{ backgroundColor: '#090A08', color: 'var(--text-main, #EAE9DE)', border: '1px solid var(--border-input, #292B23)' }}
                   required
                 />
               </div>
 
               <div>
-                <label style={{ display: 'block', fontSize: '12px', fontWeight: 600, color: 'var(--text-secondary, #9a9a9f)', marginBottom: '6px' }}>
+                <label style={{ display: 'block', fontSize: '12px', fontWeight: 600, color: 'var(--text-secondary, #929283)', marginBottom: '6px' }}>
                   Rate Limit (req/sec) *
                 </label>
                 <input
@@ -384,7 +384,7 @@ export function AdminPlans() {
                   onChange={(e) => setRateLimit(e.target.value)}
                   min="1"
                   max="10000"
-                  style={{ backgroundColor: '#0f0f11', color: 'var(--text-main, #ececec)', border: '1px solid var(--border-input, #232325)' }}
+                  style={{ backgroundColor: '#090A08', color: 'var(--text-main, #EAE9DE)', border: '1px solid var(--border-input, #292B23)' }}
                   required
                 />
               </div>

@@ -26,7 +26,7 @@ export function Layout({ children }) {
   const isClient = user?.role !== 'admin'
 
   return (
-    <div style={{ display: 'flex', minHeight: '100vh', width: '100%', backgroundColor: 'var(--bg-root, #0a0b0e)' }}>
+    <div style={{ display: 'flex', minHeight: '100vh', width: '100%', backgroundColor: 'var(--bg-root, #000000)' }}>
       <Sidebar />
       <div style={{ flex: 1, display: 'flex', flexDirection: 'column', minWidth: 0 }}>
         <Topbar />
@@ -36,7 +36,7 @@ export function Layout({ children }) {
           <div
             style={{
               backgroundColor: '#F59E0B',
-              color: '#0a0d14',
+              color: '#000000',
               padding: '12px 32px',
               display: 'flex',
               alignItems: 'center',

@@ -23,8 +23,8 @@ export function EmptyState({
         justifyContent: 'center',
         padding: '48px 24px',
         textAlign: 'center',
-        backgroundColor: 'var(--bg-surface-card, #12141a)',
-        border: '1px dashed var(--border-subtle, #1f232f)',
+        backgroundColor: 'var(--bg-surface-card, #11130F)',
+        border: '1px dashed var(--border-subtle, #292B23)',
         borderRadius: 'var(--radius-lg, 16px)',
         minHeight: '260px',
         ...style,
@@ -35,12 +35,12 @@ export function EmptyState({
           width: '48px',
           height: '48px',
           borderRadius: '12px',
-          backgroundColor: 'var(--bg-surface-elevated, #18181a)',
-          border: '1px solid var(--border-subtle, #232325)',
+          backgroundColor: 'var(--bg-surface-elevated, #090A08)',
+          border: '1px solid var(--border-subtle, #292B23)',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
-          color: 'var(--text-secondary, #9a9a9f)',
+          color: 'var(--text-secondary, #929283)',
           marginBottom: '16px',
         }}
       >
@@ -53,12 +53,12 @@ export function EmptyState({
         )}
       </div>
 
-      <div style={{ fontSize: '15px', fontWeight: 600, color: '#ffffff', marginBottom: '6px' }}>
+      <div style={{ fontSize: '15px', fontWeight: 600, color: '#EAE9DE', marginBottom: '6px' }}>
         {title}
       </div>
 
       {description && (
-        <div style={{ fontSize: '13px', color: 'var(--text-muted, #585f73)', maxWidth: '420px', lineHeight: 1.5, marginBottom: actionLabel ? '20px' : '0' }}>
+        <div style={{ fontSize: '13px', color: 'var(--text-muted, #929283)', maxWidth: '420px', lineHeight: 1.5, marginBottom: actionLabel ? '20px' : '0' }}>
           {description}
         </div>
       )}

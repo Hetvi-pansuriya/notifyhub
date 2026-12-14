@@ -132,7 +132,7 @@ export function Signup() {
 
         <div style={{ marginTop: '24px', fontSize: '13px', color: 'var(--color-muted)' }}>
           Already have an account?{' '}
-          <Link to="/login" style={{ color: '#ffffff', fontWeight: 500, textDecoration: 'underline' }}>
+          <Link to="/login" style={{ color: '#A3A66B', fontWeight: 500, textDecoration: 'underline' }}>
             Sign in
           </Link>
         </div>

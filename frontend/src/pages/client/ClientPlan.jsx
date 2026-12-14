@@ -79,10 +79,10 @@ export function ClientPlan() {
     <div style={{ display: 'flex', flexDirection: 'column', gap: '28px' }}>
       {/* Header */}
       <div>
-        <h1 style={{ fontSize: '22px', fontWeight: 700, color: '#ffffff', letterSpacing: '-0.02em', margin: 0 }}>
+        <h1 style={{ fontSize: '22px', fontWeight: 700, color: '#EAE9DE', letterSpacing: '-0.02em', margin: 0 }}>
           Plan & Quotas
         </h1>
-        <p style={{ fontSize: '13px', color: 'var(--text-muted, #585f73)', margin: '4px 0 0 0' }}>
+        <p style={{ fontSize: '13px', color: 'var(--text-muted, #929283)', margin: '4px 0 0 0' }}>
           Current subscription tier, real-time usage meters, and self-service plan selection
         </p>
       </div>
@@ -105,18 +105,18 @@ export function ClientPlan() {
       {/* Current Plan Overview Card */}
       <div
         style={{
-          backgroundColor: 'var(--bg-surface-card, #12141a)',
-          border: '1px solid var(--border-subtle, #1f232f)',
+          backgroundColor: 'var(--bg-surface-card, #11130F)',
+          border: '1px solid var(--border-subtle, #292B23)',
           borderRadius: 'var(--radius-lg, 16px)',
           padding: '24px',
         }}
       >
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '20px' }}>
           <div>
-            <div style={{ fontSize: '12px', color: 'var(--text-muted, #585f73)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
+            <div style={{ fontSize: '12px', color: 'var(--text-muted, #929283)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
               Active Subscription
             </div>
-            <div style={{ fontSize: '24px', fontWeight: 700, color: '#ffffff', marginTop: '4px' }}>
+            <div style={{ fontSize: '24px', fontWeight: 700, color: '#EAE9DE', marginTop: '4px' }}>
               {plan.name || 'Starter Plan'}
             </div>
           </div>
@@ -150,19 +150,19 @@ export function ClientPlan() {
         {/* Monthly Quota Meter */}
         <div style={{ marginBottom: '20px' }}>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '8px' }}>
-            <span style={{ fontSize: '13px', fontWeight: 600, color: '#f1f3f9' }}>
+            <span style={{ fontSize: '13px', fontWeight: 600, color: '#EAE9DE' }}>
               Monthly Usage Meter
             </span>
-            <span style={{ fontSize: '12.5px', color: 'var(--text-muted, #585f73)' }}>
+            <span style={{ fontSize: '12.5px', color: 'var(--text-muted, #929283)' }}>
               {sentThisMonth.toLocaleString()} of {monthlyLimit.toLocaleString()} emails sent ({monthlyPct}%) · {monthlyRemaining.toLocaleString()} remaining
             </span>
           </div>
-          <div style={{ width: '100%', height: '8px', backgroundColor: '#1f1f23', borderRadius: '9999px', overflow: 'hidden' }}>
+          <div style={{ width: '100%', height: '8px', backgroundColor: '#292B23', borderRadius: '9999px', overflow: 'hidden' }}>
             <div
               style={{
                 width: `${monthlyPct}%`,
                 height: '100%',
-                backgroundColor: monthlyPct > 90 ? '#ef4444' : monthlyPct > 75 ? '#f59e0b' : '#10b981',
+                backgroundColor: monthlyPct > 90 ? '#ef4444' : monthlyPct > 75 ? '#f59e0b' : '#A3A66B',
                 borderRadius: '9999px',
                 transition: 'width 0.3s ease',
               }}
@@ -173,19 +173,19 @@ export function ClientPlan() {
         {/* Daily Usage Meter */}
         <div>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '8px' }}>
-            <span style={{ fontSize: '13px', fontWeight: 600, color: '#f1f3f9' }}>
+            <span style={{ fontSize: '13px', fontWeight: 600, color: '#EAE9DE' }}>
               Daily Safety Limit
             </span>
-            <span style={{ fontSize: '12.5px', color: 'var(--text-muted, #585f73)' }}>
+            <span style={{ fontSize: '12.5px', color: 'var(--text-muted, #929283)' }}>
               {sentToday.toLocaleString()} of {dailyLimit.toLocaleString()} emails sent today ({dailyPct}%)
             </span>
           </div>
-          <div style={{ width: '100%', height: '8px', backgroundColor: '#1f1f23', borderRadius: '9999px', overflow: 'hidden' }}>
+          <div style={{ width: '100%', height: '8px', backgroundColor: '#292B23', borderRadius: '9999px', overflow: 'hidden' }}>
             <div
               style={{
                 width: `${dailyPct}%`,
                 height: '100%',
-                backgroundColor: dailyPct > 90 ? '#ef4444' : '#3b82f6',
+                backgroundColor: dailyPct > 90 ? '#ef4444' : '#A3A66B',
                 borderRadius: '9999px',
                 transition: 'width 0.3s ease',
               }}
@@ -197,10 +197,10 @@ export function ClientPlan() {
       {/* Available Plans Side-by-Side Cards (No Payment Gateway) */}
       <div>
         <div style={{ marginBottom: '16px' }}>
-          <h2 style={{ fontSize: '18px', fontWeight: 700, color: '#ffffff', margin: 0 }}>
+          <h2 style={{ fontSize: '18px', fontWeight: 700, color: '#EAE9DE', margin: 0 }}>
             Select a Plan
           </h2>
-          <p style={{ fontSize: '13px', color: 'var(--text-muted, #585f73)', margin: '4px 0 0 0' }}>
+          <p style={{ fontSize: '13px', color: 'var(--text-muted, #929283)', margin: '4px 0 0 0' }}>
             Instant tier upgrades without payment gateways or credit cards required
           </p>
         </div>
@@ -212,58 +212,66 @@ export function ClientPlan() {
               <div
                 key={p.id}
                 style={{
-                  backgroundColor: 'var(--bg-surface-card, #12141a)',
-                  border: `2px solid ${isCurrent ? '#3b82f6' : 'var(--border-subtle, #1f232f)'}`,
+                  backgroundColor: 'var(--bg-surface-card, #11130F)',
+                  border: `2px solid ${isCurrent ? '#A3A66B' : 'var(--border-subtle, #292B23)'}`,
                   borderRadius: 'var(--radius-lg, 16px)',
                   padding: '24px',
                   display: 'flex',
                   flexDirection: 'column',
                   justifyContent: 'space-between',
-                  boxShadow: isCurrent ? '0 4px 20px rgba(59, 130, 246, 0.15)' : 'none',
+                  boxShadow: isCurrent ? '0 4px 20px rgba(163, 166, 107, 0.16)' : 'none',
                 }}
               >
                 <div>
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '8px' }}>
-                    <h3 style={{ fontSize: '18px', fontWeight: 700, color: '#ffffff', margin: 0 }}>
+                    <h3 style={{ fontSize: '18px', fontWeight: 700, color: '#EAE9DE', margin: 0 }}>
                       {p.name}
                     </h3>
                     {isCurrent && (
-                      <span className="badge badge-blue" style={{ fontSize: '11px', padding: '3px 8px' }}>
+                      <span
+                        className="badge"
+                        style={{
+                          fontSize: '11px',
+                          padding: '3px 8px',
+                          backgroundColor: 'rgba(163, 166, 107, 0.16)',
+                          color: '#A3A66B',
+                        }}
+                      >
                         Active Plan
                       </span>
                     )}
                   </div>
 
-                  <p style={{ fontSize: '12.5px', color: 'var(--text-muted, #585f73)', minHeight: '36px', margin: '0 0 16px 0' }}>
+                  <p style={{ fontSize: '12.5px', color: 'var(--text-muted, #929283)', minHeight: '36px', margin: '0 0 16px 0' }}>
                     {p.description || 'Full-featured transactional email delivery'}
                   </p>
 
-                  <div style={{ fontSize: '26px', fontWeight: 700, color: '#ffffff', marginBottom: '20px' }}>
+                  <div style={{ fontSize: '26px', fontWeight: 700, color: '#EAE9DE', marginBottom: '20px' }}>
                     ₹{p.name.toLowerCase().includes('start') ? '0' : (p.name.toLowerCase().includes('grow') || p.name.toLowerCase().includes('pro')) ? '2,499' : '9,999'}
-                    <span style={{ fontSize: '13px', fontWeight: 400, color: 'var(--text-muted, #585f73)' }}>
+                    <span style={{ fontSize: '13px', fontWeight: 400, color: 'var(--text-muted, #929283)' }}>
                       {' '}/month
                     </span>
                   </div>
 
-                  <div style={{ borderTop: '1px solid var(--border-subtle, #232325)', paddingTop: '16px', display: 'flex', flexDirection: 'column', gap: '10px', fontSize: '13px' }}>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#f1f3f9' }}>
-                      <span style={{ color: '#10b981' }}>✓</span>
+                  <div style={{ borderTop: '1px solid var(--border-subtle, #292B23)', paddingTop: '16px', display: 'flex', flexDirection: 'column', gap: '10px', fontSize: '13px' }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#EAE9DE' }}>
+                      <span style={{ color: '#A3A66B' }}>✓</span>
                       <span>{(p.monthly_email_limit || 0).toLocaleString()} emails a month</span>
                     </div>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#f1f3f9' }}>
-                      <span style={{ color: '#10b981' }}>✓</span>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#EAE9DE' }}>
+                      <span style={{ color: '#A3A66B' }}>✓</span>
                       <span>{(isCurrent ? (currentPlanData?.rate_limit_per_sec || p.rate_limit_per_sec || plan.rate_limit_per_sec) : (p.rate_limit_per_sec)) || 50} requests per second</span>
                     </div>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#f1f3f9' }}>
-                      <span style={{ color: '#10b981' }}>✓</span>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#EAE9DE' }}>
+                      <span style={{ color: '#A3A66B' }}>✓</span>
                       <span>{(p.daily_email_limit || 0).toLocaleString()} emails / day safety ceiling</span>
                     </div>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#f1f3f9' }}>
-                      <span style={{ color: '#10b981' }}>✓</span>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#EAE9DE' }}>
+                      <span style={{ color: '#A3A66B' }}>✓</span>
                       <span>Priority sending</span>
                     </div>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#f1f3f9' }}>
-                      <span style={{ color: '#10b981' }}>✓</span>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#EAE9DE' }}>
+                      <span style={{ color: '#A3A66B' }}>✓</span>
                       <span>Email support</span>
                     </div>
                   </div>

@@ -18,7 +18,7 @@ export function ErrorState({
         justifyContent: 'center',
         padding: '40px 24px',
         textAlign: 'center',
-        backgroundColor: 'var(--bg-surface-card, #12141a)',
+        backgroundColor: 'var(--bg-surface-card, #11130F)',
         border: '1px solid rgba(239, 68, 68, 0.25)',
         borderRadius: 'var(--radius-lg, 16px)',
         minHeight: '220px',
@@ -45,11 +45,11 @@ export function ErrorState({
         </svg>
       </div>
 
-      <div style={{ fontSize: '15px', fontWeight: 600, color: '#ffffff', marginBottom: '6px' }}>
+      <div style={{ fontSize: '15px', fontWeight: 600, color: '#EAE9DE', marginBottom: '6px' }}>
         {title}
       </div>
 
-      <div style={{ fontSize: '13px', color: 'var(--text-muted, #585f73)', maxWidth: '400px', lineHeight: 1.5, marginBottom: onRetry ? '18px' : '0' }}>
+      <div style={{ fontSize: '13px', color: 'var(--text-muted, #929283)', maxWidth: '400px', lineHeight: 1.5, marginBottom: onRetry ? '18px' : '0' }}>
         {message}
       </div>
 

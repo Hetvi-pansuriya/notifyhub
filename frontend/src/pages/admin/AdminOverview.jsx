@@ -103,10 +103,10 @@ export function AdminOverview({ onSelectClient }) {
     <div style={{ display: 'flex', flexDirection: 'column', gap: '28px' }}>
       {/* Header */}
       <div>
-        <h1 style={{ fontSize: '22px', fontWeight: 700, color: '#ffffff', letterSpacing: '-0.02em', margin: 0 }}>
+        <h1 style={{ fontSize: '22px', fontWeight: 700, color: '#EAE9DE', letterSpacing: '-0.02em', margin: 0 }}>
           Platform Overview
         </h1>
-        <p style={{ fontSize: '13px', color: 'var(--text-muted, #585f73)', margin: '4px 0 0 0' }}>
+        <p style={{ fontSize: '13px', color: 'var(--text-muted, #929283)', margin: '4px 0 0 0' }}>
           Global delivery telemetry across all tenant clients ({userTimezone})
         </p>
       </div>
@@ -142,18 +142,18 @@ export function AdminOverview({ onSelectClient }) {
       {/* Hourly Platform Chart */}
       <div
         style={{
-          backgroundColor: 'var(--bg-surface-card, #12141a)',
-          border: '1px solid var(--border-subtle, #1f232f)',
+          backgroundColor: 'var(--bg-surface-card, #11130F)',
+          border: '1px solid var(--border-subtle, #292B23)',
           borderRadius: 'var(--radius-lg, 16px)',
           padding: '24px',
         }}
       >
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '16px' }}>
           <div>
-            <h2 style={{ fontSize: '15px', fontWeight: 600, color: '#ffffff', margin: 0 }}>
+            <h2 style={{ fontSize: '15px', fontWeight: 600, color: '#EAE9DE', margin: 0 }}>
               Emails Sent Today
             </h2>
-            <p style={{ fontSize: '12px', color: 'var(--text-muted, #585f73)', margin: '2px 0 0 0' }}>
+            <p style={{ fontSize: '12px', color: 'var(--text-muted, #929283)', margin: '2px 0 0 0' }}>
               Hourly volume across all clients today ({userTimezone})
             </p>
           </div>
@@ -162,7 +162,7 @@ export function AdminOverview({ onSelectClient }) {
         <LineChart
           data={seriesData}
           height={240}
-          strokeColor="#3b82f6"
+          strokeColor="#A3A66B"
           unit="emails"
           emptyMessage="No emails dispatched across the platform today yet."
         />
@@ -171,18 +171,18 @@ export function AdminOverview({ onSelectClient }) {
       {/* Needs Attention Card */}
       <div
         style={{
-          backgroundColor: 'var(--bg-surface-card, #12141a)',
-          border: '1px solid var(--border-subtle, #1f232f)',
+          backgroundColor: 'var(--bg-surface-card, #11130F)',
+          border: '1px solid var(--border-subtle, #292B23)',
           borderRadius: 'var(--radius-lg, 16px)',
           padding: '24px',
         }}
       >
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '16px' }}>
           <div>
-            <h2 style={{ fontSize: '15px', fontWeight: 600, color: '#ffffff', margin: 0 }}>
+            <h2 style={{ fontSize: '15px', fontWeight: 600, color: '#EAE9DE', margin: 0 }}>
               Needs Attention
             </h2>
-            <p style={{ fontSize: '12px', color: 'var(--text-muted, #585f73)', margin: '2px 0 0 0' }}>
+            <p style={{ fontSize: '12px', color: 'var(--text-muted, #929283)', margin: '2px 0 0 0' }}>
               Clients currently throttled, paused, or reaching quota ceilings
             </p>
           </div>
@@ -205,15 +205,15 @@ export function AdminOverview({ onSelectClient }) {
                   alignItems: 'center',
                   justifyContent: 'space-between',
                   padding: '12px 16px',
-                  backgroundColor: 'var(--bg-surface-elevated, #18181a)',
+                  backgroundColor: 'var(--bg-surface-elevated, #090A08)',
                   borderRadius: '10px',
-                  border: '1px solid var(--border-subtle, #232325)',
+                  border: '1px solid var(--border-subtle, #292B23)',
                   cursor: 'pointer',
                   transition: 'border-color 0.15s ease',
                 }}
               >
                 <div>
-                  <div style={{ fontSize: '14px', fontWeight: 600, color: '#ffffff' }}>
+                  <div style={{ fontSize: '14px', fontWeight: 600, color: '#EAE9DE' }}>
                     {c.name}
                   </div>
                   <div style={{ display: 'flex', gap: '6px', marginTop: '4px', flexWrap: 'wrap' }}>
@@ -237,7 +237,7 @@ export function AdminOverview({ onSelectClient }) {
                 </div>
 
                 <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-                  <span style={{ fontSize: '12px', color: 'var(--text-muted, #585f73)' }}>
+                  <span style={{ fontSize: '12px', color: 'var(--text-muted, #929283)' }}>
                     {c.emails_this_month?.toLocaleString()} / {c.monthly_limit?.toLocaleString()}
                   </span>
                   <button
@@ -260,17 +260,17 @@ export function AdminOverview({ onSelectClient }) {
       {/* Top Clients Today Table */}
       <div
         style={{
-          backgroundColor: 'var(--bg-surface-card, #12141a)',
-          border: '1px solid var(--border-subtle, #1f232f)',
+          backgroundColor: 'var(--bg-surface-card, #11130F)',
+          border: '1px solid var(--border-subtle, #292B23)',
           borderRadius: 'var(--radius-lg, 16px)',
           padding: '24px',
         }}
       >
         <div style={{ marginBottom: '16px' }}>
-          <h2 style={{ fontSize: '15px', fontWeight: 600, color: '#ffffff', margin: 0 }}>
+          <h2 style={{ fontSize: '15px', fontWeight: 600, color: '#EAE9DE', margin: 0 }}>
             Top Clients Today
           </h2>
-          <p style={{ fontSize: '12px', color: 'var(--text-muted, #585f73)', margin: '2px 0 0 0' }}>
+          <p style={{ fontSize: '12px', color: 'var(--text-muted, #929283)', margin: '2px 0 0 0' }}>
             Tenants generating the highest delivery volume today
           </p>
         </div>
@@ -285,7 +285,7 @@ export function AdminOverview({ onSelectClient }) {
           <div style={{ overflowX: 'auto' }}>
             <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '13px', textAlign: 'left' }}>
               <thead>
-                <tr style={{ borderBottom: '1px solid var(--border-subtle, #1f232f)', color: 'var(--text-muted, #585f73)' }}>
+                <tr style={{ borderBottom: '1px solid var(--border-subtle, #292B23)', color: 'var(--text-muted, #929283)' }}>
                   <th style={{ padding: '10px 12px', fontWeight: 500 }}>Client Name</th>
                   <th style={{ padding: '10px 12px', fontWeight: 500 }}>Plan</th>
                   <th style={{ padding: '10px 12px', fontWeight: 500 }}>Sent Today</th>
@@ -299,22 +299,22 @@ export function AdminOverview({ onSelectClient }) {
                   <tr
                     key={c.id}
                     onClick={() => onSelectClient && onSelectClient(c)}
-                    style={{ borderBottom: '1px solid var(--border-subtle, #1f232f)', cursor: 'pointer' }}
+                    style={{ borderBottom: '1px solid var(--border-subtle, #292B23)', cursor: 'pointer' }}
                   >
-                    <td style={{ padding: '12px', fontWeight: 600, color: '#ffffff' }}>
+                    <td style={{ padding: '12px', fontWeight: 600, color: '#EAE9DE' }}>
                       {c.name}
                     </td>
-                    <td style={{ padding: '12px', color: 'var(--text-secondary, #8c93a7)' }}>
+                    <td style={{ padding: '12px', color: 'var(--text-secondary, #929283)' }}>
                       {c.plan_name || c.plan || 'Starter'}
                     </td>
-                    <td style={{ padding: '12px', color: '#ffffff', fontWeight: 500 }}>
+                    <td style={{ padding: '12px', color: '#EAE9DE', fontWeight: 500 }}>
                       {(c.sent_today || 0).toLocaleString()}
                     </td>
                     <td style={{ padding: '12px' }}>
                       {c.failed_now > 0 ? (
                         <span style={{ color: '#f87171', fontWeight: 600 }}>{c.failed_now}</span>
                       ) : (
-                        <span style={{ color: 'var(--text-muted, #585f73)' }}>0</span>
+                        <span style={{ color: 'var(--text-muted, #929283)' }}>0</span>
                       )}
                     </td>
                     <td style={{ padding: '12px' }}>

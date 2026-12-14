@@ -18,7 +18,7 @@ export function NotFound() {
         padding: '32px',
       }}
     >
-      <div style={{ fontSize: '48px', fontWeight: 700, color: '#ffffff', marginBottom: '8px' }}>
+      <div style={{ fontSize: '48px', fontWeight: 700, color: '#EAE9DE', marginBottom: '8px' }}>
         404
       </div>
       <h1 style={{ fontSize: '20px', marginBottom: '8px' }}>

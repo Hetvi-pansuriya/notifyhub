@@ -191,8 +191,8 @@ export function Sidebar() {
       style={{
         width: 'var(--sidebar-width, 250px)',
         minWidth: 'var(--sidebar-width, 250px)',
-        backgroundColor: 'var(--bg-sidebar, #0a0b0e)',
-        borderRight: '1px solid var(--border-subtle, #1f232f)',
+        backgroundColor: 'var(--bg-sidebar, #090A08)',
+        borderRight: '1px solid var(--border-subtle, #292B23)',
         height: '100vh',
         position: 'sticky',
         top: 0,
@@ -208,10 +208,10 @@ export function Sidebar() {
         <div style={{ display: 'flex', alignItems: 'center', gap: '12px', padding: '0 8px 20px 8px' }}>
           <LogoMark size={32} />
           <div>
-            <div style={{ fontWeight: 600, fontSize: '15px', color: '#ffffff', letterSpacing: '-0.01em' }}>
+            <div style={{ fontWeight: 600, fontSize: '15px', color: '#EAE9DE', letterSpacing: '-0.01em' }}>
               NotifyHub
             </div>
-            <div style={{ fontSize: '11px', color: 'var(--text-muted, #585f73)' }}>
+            <div style={{ fontSize: '11px', color: 'var(--text-muted, #929283)' }}>
               {roleLabel}
             </div>
           </div>
@@ -231,16 +231,16 @@ export function Sidebar() {
                   gap: '12px',
                   padding: '9px 12px',
                   borderRadius: 'var(--radius-full, 9999px)',
-                  color: isActive ? '#ffffff' : 'var(--text-secondary, #9a9a9f)',
-                  backgroundColor: isActive ? 'var(--bg-surface-elevated, #1c1c1f)' : 'transparent',
+                  color: isActive ? '#EAE9DE' : 'var(--text-secondary, #929283)',
+                  backgroundColor: isActive ? 'var(--bg-surface-card, #11130F)' : 'transparent',
                   fontWeight: isActive ? 600 : 400,
                   fontSize: '13px',
                   transition: 'all 0.15s ease',
-                  border: isActive ? '1px solid var(--border-subtle, #232325)' : '1px solid transparent',
+                  border: isActive ? '1px solid #292B23' : '1px solid transparent',
                   textDecoration: 'none',
                 }}
               >
-                <span style={{ color: isActive ? '#ffffff' : 'var(--text-muted, #71717a)', display: 'flex' }}>
+                <span style={{ color: isActive ? '#A3A66B' : 'var(--text-muted, #929283)', display: 'flex' }}>
                   {item.icon}
                 </span>
                 <span>{item.name}</span>
@@ -253,7 +253,7 @@ export function Sidebar() {
       {/* User Card at bottom with Sign out */}
       <div
         style={{
-          borderTop: '1px solid var(--border-subtle, #232325)',
+          borderTop: '1px solid var(--border-subtle, #292B23)',
           paddingTop: '16px',
           display: 'flex',
           flexDirection: 'column',
@@ -261,10 +261,10 @@ export function Sidebar() {
         }}
       >
         <div style={{ padding: '0 8px' }}>
-          <div style={{ fontSize: '13px', fontWeight: 500, color: '#ffffff', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+          <div style={{ fontSize: '13px', fontWeight: 500, color: '#EAE9DE', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
             {user?.name || client?.name || 'User'}
           </div>
-          <div style={{ fontSize: '11px', color: 'var(--text-muted, #585f73)', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+          <div style={{ fontSize: '11px', color: 'var(--text-muted, #929283)', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
             {user?.email}
           </div>
         </div>

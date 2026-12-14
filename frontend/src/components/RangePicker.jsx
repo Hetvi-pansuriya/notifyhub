@@ -59,10 +59,10 @@ export function RangePicker({ selectedKey = '7d', onChange }) {
         display: 'inline-flex',
         alignItems: 'center',
         gap: '4px',
-        backgroundColor: 'var(--bg-surface-card, #141415)',
+        backgroundColor: 'var(--bg-surface-card, #11130F)',
         padding: '3px',
         borderRadius: 'var(--radius-full, 9999px)',
-        border: '1px solid var(--border-subtle, #232325)',
+        border: '1px solid var(--border-subtle, #292B23)',
       }}
     >
       {RANGE_OPTIONS.map((opt) => {
@@ -77,9 +77,9 @@ export function RangePicker({ selectedKey = '7d', onChange }) {
               borderRadius: 'var(--radius-full, 9999px)',
               fontSize: '12px',
               fontWeight: isActive ? 600 : 500,
-              color: isActive ? '#ffffff' : 'var(--text-secondary, #9a9a9f)',
-              backgroundColor: isActive ? '#222226' : 'transparent',
-              border: isActive ? '1px solid #33333a' : '1px solid transparent',
+              color: isActive ? '#EAE9DE' : 'var(--text-secondary, #929283)',
+              backgroundColor: isActive ? 'rgba(163, 166, 107, 0.16)' : 'transparent',
+              border: isActive ? '1px solid #A3A66B' : '1px solid transparent',
               cursor: 'pointer',
               transition: 'all 0.15s ease',
             }}

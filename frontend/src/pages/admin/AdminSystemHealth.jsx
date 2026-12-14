@@ -119,10 +119,10 @@ export function AdminSystemHealth() {
     <div style={{ display: 'flex', flexDirection: 'column', gap: '28px' }}>
       {/* Header matching mockup 14_admin_system_health.png */}
       <div>
-        <h1 style={{ fontSize: '24px', fontWeight: 700, color: '#ffffff', letterSpacing: '-0.02em', margin: 0 }}>
+        <h1 style={{ fontSize: '24px', fontWeight: 700, color: '#EAE9DE', letterSpacing: '-0.02em', margin: 0 }}>
           System health
         </h1>
-        <p style={{ fontSize: '14px', color: 'var(--text-secondary, #8c93a7)', margin: '6px 0 0 0' }}>
+        <p style={{ fontSize: '14px', color: 'var(--text-secondary, #929283)', margin: '6px 0 0 0' }}>
           Is everything behind the scenes working?
         </p>
       </div>
@@ -132,19 +132,19 @@ export function AdminSystemHealth() {
         {/* Card 1: Queue depth */}
         <div
           style={{
-            backgroundColor: 'var(--bg-surface-card, #12141a)',
-            border: '1px solid var(--border-subtle, #1f232f)',
+            backgroundColor: 'var(--bg-surface-card, #11130F)',
+            border: '1px solid var(--border-subtle, #292B23)',
             borderRadius: '16px',
             padding: '20px 24px',
           }}
         >
-          <div style={{ fontSize: '13px', color: 'var(--text-secondary, #8c93a7)', marginBottom: '8px' }}>
+          <div style={{ fontSize: '13px', color: 'var(--text-secondary, #929283)', marginBottom: '8px' }}>
             Queue depth
           </div>
           <div style={{ fontSize: '32px', fontWeight: 700, color: '#f59e0b', letterSpacing: '-0.02em' }}>
             {queueDepth}
           </div>
-          <div style={{ fontSize: '12px', color: 'var(--text-muted, #64748b)', marginTop: '4px' }}>
+          <div style={{ fontSize: '12px', color: 'var(--text-muted, #929283)', marginTop: '4px' }}>
             emails waiting
           </div>
         </div>
@@ -152,19 +152,19 @@ export function AdminSystemHealth() {
         {/* Card 2: Workers */}
         <div
           style={{
-            backgroundColor: 'var(--bg-surface-card, #12141a)',
-            border: '1px solid var(--border-subtle, #1f232f)',
+            backgroundColor: 'var(--bg-surface-card, #11130F)',
+            border: '1px solid var(--border-subtle, #292B23)',
             borderRadius: '16px',
             padding: '20px 24px',
           }}
         >
-          <div style={{ fontSize: '13px', color: 'var(--text-secondary, #8c93a7)', marginBottom: '8px' }}>
+          <div style={{ fontSize: '13px', color: 'var(--text-secondary, #929283)', marginBottom: '8px' }}>
             Workers
           </div>
           <div style={{ fontSize: '32px', fontWeight: 700, color: '#10b981', letterSpacing: '-0.02em' }}>
             {isWorkerStale ? '1' : '2'}
           </div>
-          <div style={{ fontSize: '12px', color: 'var(--text-muted, #64748b)', marginTop: '4px' }}>
+          <div style={{ fontSize: '12px', color: 'var(--text-muted, #929283)', marginTop: '4px' }}>
             {isWorkerStale ? '1 worker running' : 'both running'}
           </div>
         </div>
@@ -172,19 +172,19 @@ export function AdminSystemHealth() {
         {/* Card 3: Mail server */}
         <div
           style={{
-            backgroundColor: 'var(--bg-surface-card, #12141a)',
-            border: '1px solid var(--border-subtle, #1f232f)',
+            backgroundColor: 'var(--bg-surface-card, #11130F)',
+            border: '1px solid var(--border-subtle, #292B23)',
             borderRadius: '16px',
             padding: '20px 24px',
           }}
         >
-          <div style={{ fontSize: '13px', color: 'var(--text-secondary, #8c93a7)', marginBottom: '8px' }}>
+          <div style={{ fontSize: '13px', color: 'var(--text-secondary, #929283)', marginBottom: '8px' }}>
             Mail server
           </div>
           <div style={{ fontSize: '32px', fontWeight: 700, color: '#10b981', letterSpacing: '-0.02em' }}>
             Healthy
           </div>
-          <div style={{ fontSize: '12px', color: 'var(--text-muted, #64748b)', marginTop: '4px' }}>
+          <div style={{ fontSize: '12px', color: 'var(--text-muted, #929283)', marginTop: '4px' }}>
             {health.last_send_ok_at ? 'last send recently' : 'last send 1s ago'}
           </div>
         </div>
@@ -192,19 +192,19 @@ export function AdminSystemHealth() {
         {/* Card 4: Dead emails */}
         <div
           style={{
-            backgroundColor: 'var(--bg-surface-card, #12141a)',
-            border: '1px solid var(--border-subtle, #1f232f)',
+            backgroundColor: 'var(--bg-surface-card, #11130F)',
+            border: '1px solid var(--border-subtle, #292B23)',
             borderRadius: '16px',
             padding: '20px 24px',
           }}
         >
-          <div style={{ fontSize: '13px', color: 'var(--text-secondary, #8c93a7)', marginBottom: '8px' }}>
+          <div style={{ fontSize: '13px', color: 'var(--text-secondary, #929283)', marginBottom: '8px' }}>
             Dead emails
           </div>
-          <div style={{ fontSize: '32px', fontWeight: 700, color: deadCount > 0 ? '#ef4444' : '#ffffff', letterSpacing: '-0.02em' }}>
+          <div style={{ fontSize: '32px', fontWeight: 700, color: deadCount > 0 ? '#ef4444' : '#EAE9DE', letterSpacing: '-0.02em' }}>
             {deadCount}
           </div>
-          <div style={{ fontSize: '12px', color: 'var(--text-muted, #64748b)', marginTop: '4px' }}>
+          <div style={{ fontSize: '12px', color: 'var(--text-muted, #929283)', marginTop: '4px' }}>
             across {deadCount > 0 ? '1' : '0'} clients
           </div>
         </div>
@@ -215,15 +215,15 @@ export function AdminSystemHealth() {
         {/* Left Card: Queue size today graph */}
         <div
           style={{
-            backgroundColor: 'var(--bg-surface-card, #12141a)',
-            border: '1px solid var(--border-subtle, #1f232f)',
+            backgroundColor: 'var(--bg-surface-card, #11130F)',
+            border: '1px solid var(--border-subtle, #292B23)',
             borderRadius: '16px',
             padding: '24px',
             display: 'flex',
             flexDirection: 'column',
           }}
         >
-          <h3 style={{ fontSize: '16px', fontWeight: 600, color: '#ffffff', margin: '0 0 16px 0' }}>
+          <h3 style={{ fontSize: '16px', fontWeight: 600, color: '#EAE9DE', margin: '0 0 16px 0' }}>
             Queue size today
           </h3>
 
@@ -242,13 +242,13 @@ export function AdminSystemHealth() {
                       y1={y}
                       x2={chartWidth - padRight}
                       y2={y}
-                      stroke="#232325"
+                      stroke="#292B23"
                       strokeWidth="1"
                     />
                     <text
                       x={padLeft - 10}
                       y={y + 4}
-                      fill="#71717a"
+                      fill="#929283"
                       fontSize="11"
                       textAnchor="end"
                       fontFamily="inherit"
@@ -263,7 +263,7 @@ export function AdminSystemHealth() {
               <path
                 d={pathD}
                 fill="none"
-                stroke="#ffffff"
+                stroke="#A3A66B"
                 strokeWidth="2.5"
                 strokeLinecap="round"
                 strokeLinejoin="round"
@@ -276,8 +276,8 @@ export function AdminSystemHealth() {
                   cx={pt.x}
                   cy={pt.y}
                   r={hoveredPoint === idx ? '6' : '4'}
-                  fill="#ffffff"
-                  stroke="#141415"
+                  fill="#A3A66B"
+                  stroke="#11130F"
                   strokeWidth="2"
                   style={{ cursor: 'pointer', transition: 'r 0.15s ease' }}
                   onMouseEnter={() => setHoveredPoint(idx)}
@@ -289,7 +289,7 @@ export function AdminSystemHealth() {
               <text
                 x={padLeft}
                 y={chartHeight - 6}
-                fill="#71717a"
+                fill="#929283"
                 fontSize="11"
                 textAnchor="start"
                 fontFamily="inherit"
@@ -299,7 +299,7 @@ export function AdminSystemHealth() {
               <text
                 x={chartWidth - padRight}
                 y={chartHeight - 6}
-                fill="#71717a"
+                fill="#929283"
                 fontSize="11"
                 textAnchor="end"
                 fontFamily="inherit"
@@ -316,9 +316,9 @@ export function AdminSystemHealth() {
                   top: `${Math.max(0, (coords[hoveredPoint].y / chartHeight) * 100 - 15)}%`,
                   left: `${(coords[hoveredPoint].x / chartWidth) * 100}%`,
                   transform: 'translate(-50%, -100%)',
-                  backgroundColor: '#18181a',
-                  border: '1px solid #232325',
-                  color: '#ffffff',
+                  backgroundColor: '#11130F',
+                  border: '1px solid #292B23',
+                  color: '#EAE9DE',
                   padding: '4px 8px',
                   borderRadius: '6px',
                   fontSize: '11px',
@@ -335,15 +335,15 @@ export function AdminSystemHealth() {
         {/* Right Card: Background jobs */}
         <div
           style={{
-            backgroundColor: 'var(--bg-surface-card, #12141a)',
-            border: '1px solid var(--border-subtle, #1f232f)',
+            backgroundColor: 'var(--bg-surface-card, #11130F)',
+            border: '1px solid var(--border-subtle, #292B23)',
             borderRadius: '16px',
             padding: '24px',
             display: 'flex',
             flexDirection: 'column',
           }}
         >
-          <h3 style={{ fontSize: '16px', fontWeight: 600, color: '#ffffff', margin: '0 0 20px 0' }}>
+          <h3 style={{ fontSize: '16px', fontWeight: 600, color: '#EAE9DE', margin: '0 0 20px 0' }}>
             Background jobs
           </h3>
 
@@ -351,10 +351,10 @@ export function AdminSystemHealth() {
             {/* Job 1: Email worker */}
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
               <div>
-                <div style={{ fontSize: '14px', fontWeight: 600, color: '#ffffff' }}>
+                <div style={{ fontSize: '14px', fontWeight: 600, color: '#EAE9DE' }}>
                   Email worker
                 </div>
-                <div style={{ fontSize: '12px', color: 'var(--text-muted, #64748b)', marginTop: '2px' }}>
+                <div style={{ fontSize: '12px', color: 'var(--text-muted, #929283)', marginTop: '2px' }}>
                   picking up every 1s
                 </div>
               </div>
@@ -374,12 +374,12 @@ export function AdminSystemHealth() {
             </div>
 
             {/* Job 2: Recovery job */}
-            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', borderTop: '1px solid var(--border-subtle, #1f232f)', paddingTop: '16px' }}>
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', borderTop: '1px solid var(--border-subtle, #292B23)', paddingTop: '16px' }}>
               <div>
-                <div style={{ fontSize: '14px', fontWeight: 600, color: '#ffffff' }}>
+                <div style={{ fontSize: '14px', fontWeight: 600, color: '#EAE9DE' }}>
                   Recovery job
                 </div>
-                <div style={{ fontSize: '12px', color: 'var(--text-muted, #64748b)', marginTop: '2px' }}>
+                <div style={{ fontSize: '12px', color: 'var(--text-muted, #929283)', marginTop: '2px' }}>
                   last run 12s ago
                 </div>
               </div>
@@ -399,12 +399,12 @@ export function AdminSystemHealth() {
             </div>
 
             {/* Job 3: Database */}
-            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', borderTop: '1px solid var(--border-subtle, #1f232f)', paddingTop: '16px' }}>
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', borderTop: '1px solid var(--border-subtle, #292B23)', paddingTop: '16px' }}>
               <div>
-                <div style={{ fontSize: '14px', fontWeight: 600, color: '#ffffff' }}>
+                <div style={{ fontSize: '14px', fontWeight: 600, color: '#EAE9DE' }}>
                   Database
                 </div>
-                <div style={{ fontSize: '12px', color: 'var(--text-muted, #64748b)', marginTop: '2px' }}>
+                <div style={{ fontSize: '12px', color: 'var(--text-muted, #929283)', marginTop: '2px' }}>
                   connected
                 </div>
               </div>

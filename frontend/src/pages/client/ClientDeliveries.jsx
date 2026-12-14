@@ -57,6 +57,7 @@ export function ClientDeliveries({ onSelectDelivery }) {
     const q = search.toLowerCase()
     return (
       d.id?.toLowerCase().includes(q) ||
+      d.to_email?.toLowerCase().includes(q) ||
       d.recipient_email?.toLowerCase().includes(q) ||
       d.rendered_subject?.toLowerCase().includes(q) ||
       d.event_type?.toLowerCase().includes(q)
@@ -86,10 +87,10 @@ export function ClientDeliveries({ onSelectDelivery }) {
     <div style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
       {/* Header */}
       <div>
-        <h1 style={{ fontSize: '22px', fontWeight: 700, color: '#ffffff', letterSpacing: '-0.02em', margin: 0 }}>
+        <h1 style={{ fontSize: '22px', fontWeight: 700, color: '#EAE9DE', letterSpacing: '-0.02em', margin: 0 }}>
           Deliveries
         </h1>
-        <p style={{ fontSize: '13px', color: 'var(--text-muted, #585f73)', margin: '4px 0 0 0' }}>
+        <p style={{ fontSize: '13px', color: 'var(--text-muted, #929283)', margin: '4px 0 0 0' }}>
           Historical record of all emails dispatched through the NotifyHub API
         </p>
       </div>
@@ -97,8 +98,8 @@ export function ClientDeliveries({ onSelectDelivery }) {
       {/* Main Table Card */}
       <div
         style={{
-          backgroundColor: 'var(--bg-surface-card, #12141a)',
-          border: '1px solid var(--border-subtle, #1f232f)',
+          backgroundColor: 'var(--bg-surface-card, #11130F)',
+          border: '1px solid var(--border-subtle, #292B23)',
           borderRadius: 'var(--radius-lg, 16px)',
           padding: '24px',
         }}
@@ -144,10 +145,10 @@ export function ClientDeliveries({ onSelectDelivery }) {
               style={{
                 width: '100%',
                 padding: '7px 14px',
-                backgroundColor: '#0f0f11',
-                border: '1px solid var(--border-input, #232325)',
+                backgroundColor: '#090A08',
+                border: '1px solid var(--border-input, #292B23)',
                 borderRadius: 'var(--radius-full, 9999px)',
-                color: '#ffffff',
+                color: '#EAE9DE',
                 fontSize: '12.5px',
                 outline: 'none',
               }}
@@ -172,7 +173,7 @@ export function ClientDeliveries({ onSelectDelivery }) {
           <div style={{ overflowX: 'auto' }}>
             <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '13px', textAlign: 'left' }}>
               <thead>
-                <tr style={{ borderBottom: '1px solid var(--border-subtle, #1f232f)', color: 'var(--text-muted, #585f73)' }}>
+                <tr style={{ borderBottom: '1px solid var(--border-subtle, #292B23)', color: 'var(--text-muted, #929283)' }}>
                   <th style={{ padding: '10px 12px', fontWeight: 500 }}>Status</th>
                   <th style={{ padding: '10px 12px', fontWeight: 500 }}>Recipient</th>
                   <th style={{ padding: '10px 12px', fontWeight: 500 }}>Event & Subject</th>
@@ -187,25 +188,25 @@ export function ClientDeliveries({ onSelectDelivery }) {
                     key={item.id}
                     onClick={() => onSelectDelivery && onSelectDelivery(item)}
                     style={{
-                      borderBottom: '1px solid var(--border-subtle, #1f232f)',
+                      borderBottom: '1px solid var(--border-subtle, #292B23)',
                       cursor: 'pointer',
                       transition: 'background-color 0.12s',
                     }}
                   >
                     <td style={{ padding: '12px' }}>{getStatusBadge(item.status)}</td>
-                    <td style={{ padding: '12px', color: '#ffffff', fontWeight: 500 }}>
-                      {item.recipient_email || '—'}
+                    <td style={{ padding: '12px', color: '#EAE9DE', fontWeight: 500 }}>
+                      {item.to_email || item.recipient_email || '—'}
                     </td>
-                    <td style={{ padding: '12px', color: 'var(--text-secondary, #8c93a7)' }}>
-                      <div style={{ fontWeight: 500, color: '#f1f3f9' }}>{item.event_type || 'default'}</div>
-                      <div style={{ fontSize: '11.5px', color: 'var(--text-muted, #585f73)', maxWidth: '280px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                    <td style={{ padding: '12px', color: 'var(--text-secondary, #929283)' }}>
+                      <div style={{ fontWeight: 500, color: '#EAE9DE' }}>{item.event_type || 'default'}</div>
+                      <div style={{ fontSize: '11.5px', color: 'var(--text-muted, #929283)', maxWidth: '280px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                         {item.rendered_subject || '—'}
                       </div>
                     </td>
-                    <td style={{ padding: '12px', color: 'var(--text-secondary, #8c93a7)' }}>
+                    <td style={{ padding: '12px', color: 'var(--text-secondary, #929283)' }}>
                       {item.attempt_count ?? 0}
                     </td>
-                    <td style={{ padding: '12px', color: 'var(--text-muted, #585f73)', whiteSpace: 'nowrap' }}>
+                    <td style={{ padding: '12px', color: 'var(--text-muted, #929283)', whiteSpace: 'nowrap' }}>
                       {formatRelative(item.created_at)}
                     </td>
                     <td style={{ padding: '12px', textAlign: 'right' }}>
@@ -236,9 +237,9 @@ export function ClientDeliveries({ onSelectDelivery }) {
               justifyContent: 'space-between',
               marginTop: '20px',
               paddingTop: '16px',
-              borderTop: '1px solid var(--border-subtle, #1f232f)',
+              borderTop: '1px solid var(--border-subtle, #292B23)',
               fontSize: '12.5px',
-              color: 'var(--text-muted, #585f73)',
+              color: 'var(--text-muted, #929283)',
             }}
           >
             <div>Page {page + 1}</div>

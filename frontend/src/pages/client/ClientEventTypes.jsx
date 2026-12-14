@@ -23,7 +23,7 @@ function ToggleSwitch({ checked, onChange, disabled }) {
         width: '38px',
         height: '22px',
         borderRadius: '9999px',
-        backgroundColor: checked ? '#ffffff' : '#272b38',
+        backgroundColor: checked ? '#A3A66B' : '#292B23',
         border: 'none',
         cursor: disabled ? 'not-allowed' : 'pointer',
         position: 'relative',
@@ -39,7 +39,7 @@ function ToggleSwitch({ checked, onChange, disabled }) {
           width: '16px',
           height: '16px',
           borderRadius: '50%',
-          backgroundColor: checked ? '#0a0d14' : '#8c93a7',
+          backgroundColor: checked ? '#000000' : '#929283',
           position: 'absolute',
           left: checked ? '19px' : '3px',
           transition: 'left 0.2s ease, background-color 0.2s ease',
@@ -248,7 +248,7 @@ export function ClientEventTypes() {
             display: 'inline-block',
             padding: '3px 10px',
             borderRadius: '9999px',
-            backgroundColor: '#3b1419',
+            backgroundColor: 'rgba(239, 68, 68, 0.14)',
             color: '#f87171',
             fontSize: '11.5px',
             fontWeight: 600,
@@ -265,8 +265,8 @@ export function ClientEventTypes() {
             display: 'inline-block',
             padding: '3px 10px',
             borderRadius: '9999px',
-            backgroundColor: '#2e2311',
-            color: '#f59e0b',
+            backgroundColor: 'rgba(245, 158, 11, 0.14)',
+            color: '#fbbf24',
             fontSize: '11.5px',
             fontWeight: 600,
           }}
@@ -281,8 +281,8 @@ export function ClientEventTypes() {
           display: 'inline-block',
           padding: '3px 10px',
           borderRadius: '9999px',
-          backgroundColor: 'var(--bg-surface-elevated, #18181a)',
-          color: 'var(--text-secondary, #9a9a9f)',
+          backgroundColor: 'var(--bg-surface-elevated, #090A08)',
+          color: 'var(--text-secondary, #929283)',
           fontSize: '11.5px',
           fontWeight: 600,
         }}
@@ -297,10 +297,10 @@ export function ClientEventTypes() {
       {/* Header matching mockup 04_client_event_types.png */}
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '16px' }}>
         <div>
-          <h1 style={{ fontSize: '24px', fontWeight: 700, color: '#ffffff', letterSpacing: '-0.02em', margin: 0 }}>
+          <h1 style={{ fontSize: '24px', fontWeight: 700, color: '#EAE9DE', letterSpacing: '-0.02em', margin: 0 }}>
             Event types
           </h1>
-          <p style={{ fontSize: '13px', color: 'var(--text-muted, #585f73)', margin: '4px 0 0 0' }}>
+          <p style={{ fontSize: '13px', color: 'var(--text-muted, #929283)', margin: '4px 0 0 0' }}>
             Choose how urgent each kind of email is and what happens if it fails.
           </p>
         </div>
@@ -317,8 +317,8 @@ export function ClientEventTypes() {
       {/* Main Table Card */}
       <div
         style={{
-          backgroundColor: 'var(--bg-surface-card, #12141a)',
-          border: '1px solid var(--border-subtle, #1f232f)',
+          backgroundColor: 'var(--bg-surface-card, #11130F)',
+          border: '1px solid var(--border-subtle, #292B23)',
           borderRadius: 'var(--radius-lg, 16px)',
           padding: '24px',
         }}
@@ -339,7 +339,7 @@ export function ClientEventTypes() {
             <div style={{ overflowX: 'auto' }}>
               <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '13.5px', textAlign: 'left' }}>
                 <thead>
-                  <tr style={{ borderBottom: '1px solid var(--border-subtle, #1f232f)', color: 'var(--text-muted, #585f73)' }}>
+                  <tr style={{ borderBottom: '1px solid var(--border-subtle, #292B23)', color: 'var(--text-muted, #929283)' }}>
                     <th style={{ padding: '12px 14px', fontWeight: 500 }}>Event type</th>
                     <th style={{ padding: '12px 14px', fontWeight: 500 }}>Priority</th>
                     <th style={{ padding: '12px 14px', fontWeight: 500 }}>Expires after</th>
@@ -353,22 +353,22 @@ export function ClientEventTypes() {
                     <tr
                       key={et.event_type}
                       style={{
-                        borderBottom: '1px solid var(--border-subtle, #1f232f)',
+                        borderBottom: '1px solid var(--border-subtle, #292B23)',
                         transition: 'background-color 0.15s',
                         cursor: 'pointer',
                       }}
                       onClick={() => handleOpenModal(et)}
                     >
-                      <td style={{ padding: '16px 14px', fontWeight: 600, color: '#ffffff' }}>
+                      <td style={{ padding: '16px 14px', fontWeight: 600, color: '#EAE9DE' }}>
                         {et.event_type}
                       </td>
                       <td style={{ padding: '16px 14px' }}>
                         {renderPriorityBadge(et.priority)}
                       </td>
-                      <td style={{ padding: '16px 14px', color: 'var(--text-secondary, #8c93a7)' }}>
+                      <td style={{ padding: '16px 14px', color: 'var(--text-secondary, #929283)' }}>
                         {formatExpiry(et.ttl_seconds)}
                       </td>
-                      <td style={{ padding: '16px 14px', color: 'var(--text-secondary, #8c93a7)' }}>
+                      <td style={{ padding: '16px 14px', color: 'var(--text-secondary, #929283)' }}>
                         {formatRetry(et.retry_schedule)}
                       </td>
                       <td style={{ padding: '16px 14px' }} onClick={(e) => e.stopPropagation()}>
@@ -392,12 +392,12 @@ export function ClientEventTypes() {
             {/* Bottom Callout Note matching mockup 04_client_event_types.png */}
             <div
               style={{
-                backgroundColor: 'var(--bg-surface-elevated, #18181a)',
-                border: '1px solid var(--border-subtle, #232325)',
+                backgroundColor: 'var(--bg-surface-elevated, #090A08)',
+                border: '1px solid var(--border-subtle, #292B23)',
                 borderRadius: '10px',
                 padding: '14px 18px',
                 fontSize: '13px',
-                color: 'var(--text-secondary, #9a9a9f)',
+                color: 'var(--text-secondary, #929283)',
                 lineHeight: '1.5',
               }}
             >
@@ -428,24 +428,24 @@ export function ClientEventTypes() {
         >
           <div
             style={{
-              backgroundColor: 'var(--bg-surface-card, #141415)',
-              border: '1px solid var(--border-subtle, #232325)',
+              backgroundColor: 'var(--bg-surface-card, #11130F)',
+              border: '1px solid var(--border-subtle, #292B23)',
               borderRadius: '16px',
               width: '100%',
               maxWidth: '520px',
               padding: '28px',
-              boxShadow: '0 20px 40px rgba(0,0,0,0.6)',
+              boxShadow: '0 20px 40px rgba(0,0,0,0.75)',
             }}
             onClick={(e) => e.stopPropagation()}
           >
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '20px' }}>
-              <h2 style={{ fontSize: '18px', fontWeight: 700, color: 'var(--text-main, #ececec)', margin: 0 }}>
+              <h2 style={{ fontSize: '18px', fontWeight: 700, color: 'var(--text-main, #EAE9DE)', margin: 0 }}>
                 {editingType ? `Edit ${editingType.event_type}` : 'New event type'}
               </h2>
               <button
                 type="button"
                 onClick={() => setIsModalOpen(false)}
-                style={{ background: 'none', border: 'none', color: 'var(--text-secondary, #9a9a9f)', cursor: 'pointer', fontSize: '20px' }}
+                style={{ background: 'none', border: 'none', color: 'var(--text-secondary, #929283)', cursor: 'pointer', fontSize: '20px' }}
               >
                 ×
               </button>
@@ -469,7 +469,7 @@ export function ClientEventTypes() {
 
             <form onSubmit={handleSave} style={{ display: 'flex', flexDirection: 'column', gap: '18px' }}>
               <div>
-                <label style={{ display: 'block', fontSize: '13px', fontWeight: 600, color: '#ffffff', marginBottom: '6px' }}>
+                <label style={{ display: 'block', fontSize: '13px', fontWeight: 600, color: '#EAE9DE', marginBottom: '6px' }}>
                   Event Type Identifier
                 </label>
                 <input
@@ -482,18 +482,18 @@ export function ClientEventTypes() {
                   disabled={Boolean(editingType)}
                   required
                 />
-                <span style={{ fontSize: '11px', color: 'var(--text-muted, #585f73)', marginTop: '4px', display: 'block' }}>
+                <span style={{ fontSize: '11px', color: 'var(--text-muted, #929283)', marginTop: '4px', display: 'block' }}>
                   Lowercase alphanumeric with underscores. Match the event_type sent to POST /api/events.
                 </span>
               </div>
 
               <div>
-                <label style={{ display: 'block', fontSize: '13px', fontWeight: 600, color: '#ffffff', marginBottom: '6px' }}>
+                <label style={{ display: 'block', fontSize: '13px', fontWeight: 600, color: '#EAE9DE', marginBottom: '6px' }}>
                   Dispatch Priority Tier
                 </label>
                 <select
                   className="input-base"
-                  style={{ width: '100%', boxSizing: 'border-box', backgroundColor: '#0f0f11', color: '#ffffff' }}
+                  style={{ width: '100%', boxSizing: 'border-box', backgroundColor: '#090A08', color: '#EAE9DE' }}
                   value={priority}
                   onChange={(e) => setPriority(Number(e.target.value))}
                 >
@@ -504,12 +504,12 @@ export function ClientEventTypes() {
               </div>
 
               <div>
-                <label style={{ display: 'block', fontSize: '13px', fontWeight: 600, color: '#ffffff', marginBottom: '6px' }}>
+                <label style={{ display: 'block', fontSize: '13px', fontWeight: 600, color: '#EAE9DE', marginBottom: '6px' }}>
                   Expires After (Time-to-Live)
                 </label>
                 <select
                   className="input-base"
-                  style={{ width: '100%', boxSizing: 'border-box', backgroundColor: '#0f0f11', color: '#ffffff', marginBottom: ttlOption === 'custom' ? '8px' : '0' }}
+                  style={{ width: '100%', boxSizing: 'border-box', backgroundColor: '#090A08', color: '#EAE9DE', marginBottom: ttlOption === 'custom' ? '8px' : '0' }}
                   value={ttlOption}
                   onChange={(e) => setTtlOption(e.target.value)}
                 >
@@ -532,7 +532,7 @@ export function ClientEventTypes() {
               </div>
 
               <div>
-                <label style={{ display: 'block', fontSize: '13px', fontWeight: 600, color: '#ffffff', marginBottom: '6px' }}>
+                <label style={{ display: 'block', fontSize: '13px', fontWeight: 600, color: '#EAE9DE', marginBottom: '6px' }}>
                   Retry Schedule (Seconds)
                 </label>
                 <input
@@ -544,13 +544,13 @@ export function ClientEventTypes() {
                   onChange={(e) => setCustomRetry(e.target.value)}
                   required
                 />
-                <span style={{ fontSize: '11px', color: 'var(--text-muted, #585f73)', marginTop: '4px', display: 'block' }}>
+                <span style={{ fontSize: '11px', color: 'var(--text-muted, #929283)', marginTop: '4px', display: 'block' }}>
                   JSON array of retry intervals. For OTP use [2, 5], for reports use [60, 300].
                 </span>
               </div>
 
               <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', paddingTop: '4px' }}>
-                <label style={{ display: 'flex', alignItems: 'center', gap: '10px', fontSize: '13px', color: '#f1f3f9', cursor: 'pointer' }}>
+                <label style={{ display: 'flex', alignItems: 'center', gap: '10px', fontSize: '13px', color: '#EAE9DE', cursor: 'pointer' }}>
                   <input
                     type="checkbox"
                     checked={respectOptOut}
@@ -558,7 +558,7 @@ export function ClientEventTypes() {
                   />
                   <span>Respect recipient opt-outs (Unsubscribe honor)</span>
                 </label>
-                <label style={{ display: 'flex', alignItems: 'center', gap: '10px', fontSize: '13px', color: '#f1f3f9', cursor: 'pointer' }}>
+                <label style={{ display: 'flex', alignItems: 'center', gap: '10px', fontSize: '13px', color: '#EAE9DE', cursor: 'pointer' }}>
                   <input
                     type="checkbox"
                     checked={sensitive}

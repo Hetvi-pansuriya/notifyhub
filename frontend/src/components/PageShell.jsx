@@ -40,7 +40,7 @@ export function ComingNextCard({ message = "This page is coming next" }) {
         style={{
           fontSize: '15px',
           fontWeight: 500,
-          color: '#ffffff',
+          color: '#EAE9DE',
           marginBottom: '6px',
         }}
       >

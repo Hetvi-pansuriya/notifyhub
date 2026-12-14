@@ -97,10 +97,10 @@ export function ClientProfile() {
     <div style={{ display: 'flex', flexDirection: 'column', gap: '28px' }}>
       {/* Page Header */}
       <div>
-        <h1 style={{ fontSize: '22px', fontWeight: 700, color: '#ffffff', letterSpacing: '-0.02em', margin: 0 }}>
+        <h1 style={{ fontSize: '22px', fontWeight: 700, color: '#EAE9DE', letterSpacing: '-0.02em', margin: 0 }}>
           Profile & Organization
         </h1>
-        <p style={{ fontSize: '13px', color: 'var(--text-muted, #585f73)', margin: '4px 0 0 0' }}>
+        <p style={{ fontSize: '13px', color: 'var(--text-muted, #929283)', margin: '4px 0 0 0' }}>
           Organization metadata, email sender branding, and subscription overview
         </p>
       </div>
@@ -123,37 +123,37 @@ export function ClientProfile() {
       {/* Account & Organization Overview Card */}
       <div
         style={{
-          backgroundColor: 'var(--bg-surface-card, #12141a)',
-          border: '1px solid var(--border-subtle, #1f232f)',
+          backgroundColor: 'var(--bg-surface-card, #11130F)',
+          border: '1px solid var(--border-subtle, #292B23)',
           borderRadius: 'var(--radius-lg, 16px)',
           padding: '24px',
         }}
       >
         <div style={{ marginBottom: '18px' }}>
-          <h2 style={{ fontSize: '16px', fontWeight: 600, color: '#ffffff', margin: 0 }}>
+          <h2 style={{ fontSize: '16px', fontWeight: 600, color: '#EAE9DE', margin: 0 }}>
             Account & Tenant Overview
           </h2>
-          <p style={{ fontSize: '12.5px', color: 'var(--text-muted, #585f73)', margin: '4px 0 0 0' }}>
+          <p style={{ fontSize: '12.5px', color: 'var(--text-muted, #929283)', margin: '4px 0 0 0' }}>
             Registered tenant credentials and system throughput entitlements
           </p>
         </div>
 
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '14px' }}>
-          <div style={{ padding: '14px 16px', backgroundColor: 'var(--bg-surface-elevated, #18181a)', borderRadius: '10px', border: '1px solid var(--border-subtle, #232325)' }}>
-            <div style={{ fontSize: '12px', color: 'var(--text-muted, #71717a)' }}>Owner Email</div>
-            <div style={{ fontSize: '14px', fontWeight: 600, color: 'var(--text-main, #ececec)', marginTop: '4px' }}>{ownerEmail}</div>
+          <div style={{ padding: '14px 16px', backgroundColor: 'var(--bg-surface-elevated, #090A08)', borderRadius: '10px', border: '1px solid var(--border-subtle, #292B23)' }}>
+            <div style={{ fontSize: '12px', color: 'var(--text-muted, #929283)' }}>Owner Email</div>
+            <div style={{ fontSize: '14px', fontWeight: 600, color: 'var(--text-main, #EAE9DE)', marginTop: '4px' }}>{ownerEmail}</div>
           </div>
-          <div style={{ padding: '14px 16px', backgroundColor: 'var(--bg-surface-elevated, #18181a)', borderRadius: '10px', border: '1px solid var(--border-subtle, #232325)' }}>
-            <div style={{ fontSize: '12px', color: 'var(--text-muted, #71717a)' }}>Account Role</div>
+          <div style={{ padding: '14px 16px', backgroundColor: 'var(--bg-surface-elevated, #090A08)', borderRadius: '10px', border: '1px solid var(--border-subtle, #292B23)' }}>
+            <div style={{ fontSize: '12px', color: 'var(--text-muted, #929283)' }}>Account Role</div>
             <div style={{ fontSize: '14px', fontWeight: 600, color: '#4ade80', marginTop: '4px' }}>Organization Owner</div>
           </div>
-          <div style={{ padding: '14px 16px', backgroundColor: 'var(--bg-surface-elevated, #18181a)', borderRadius: '10px', border: '1px solid var(--border-subtle, #232325)' }}>
-            <div style={{ fontSize: '12px', color: 'var(--text-muted, #71717a)' }}>Throughput Rate Limit</div>
-            <div style={{ fontSize: '14px', fontWeight: 600, color: 'var(--text-main, #ececec)', marginTop: '4px' }}>{rateLimit} requests / sec</div>
+          <div style={{ padding: '14px 16px', backgroundColor: 'var(--bg-surface-elevated, #090A08)', borderRadius: '10px', border: '1px solid var(--border-subtle, #292B23)' }}>
+            <div style={{ fontSize: '12px', color: 'var(--text-muted, #929283)' }}>Throughput Rate Limit</div>
+            <div style={{ fontSize: '14px', fontWeight: 600, color: 'var(--text-main, #EAE9DE)', marginTop: '4px' }}>{rateLimit} requests / sec</div>
           </div>
-          <div style={{ padding: '14px 16px', backgroundColor: 'var(--bg-surface-elevated, #18181a)', borderRadius: '10px', border: '1px solid var(--border-subtle, #232325)' }}>
-            <div style={{ fontSize: '12px', color: 'var(--text-muted, #71717a)' }}>Member Status</div>
-            <div style={{ fontSize: '14px', fontWeight: 600, color: 'var(--text-main, #ececec)', marginTop: '4px' }}>{memberSince}</div>
+          <div style={{ padding: '14px 16px', backgroundColor: 'var(--bg-surface-elevated, #090A08)', borderRadius: '10px', border: '1px solid var(--border-subtle, #292B23)' }}>
+            <div style={{ fontSize: '12px', color: 'var(--text-muted, #929283)' }}>Member Status</div>
+            <div style={{ fontSize: '14px', fontWeight: 600, color: 'var(--text-main, #EAE9DE)', marginTop: '4px' }}>{memberSince}</div>
           </div>
         </div>
       </div>
@@ -161,17 +161,17 @@ export function ClientProfile() {
       {/* Editable Organization & Sender Branding Form */}
       <div
         style={{
-          backgroundColor: 'var(--bg-surface-card, #12141a)',
-          border: '1px solid var(--border-subtle, #1f232f)',
+          backgroundColor: 'var(--bg-surface-card, #11130F)',
+          border: '1px solid var(--border-subtle, #292B23)',
           borderRadius: 'var(--radius-lg, 16px)',
           padding: '24px',
         }}
       >
         <div style={{ marginBottom: '18px' }}>
-          <h2 style={{ fontSize: '16px', fontWeight: 600, color: '#ffffff', margin: 0 }}>
+          <h2 style={{ fontSize: '16px', fontWeight: 600, color: '#EAE9DE', margin: 0 }}>
             Sender Identity & Branding
           </h2>
-          <p style={{ fontSize: '12.5px', color: 'var(--text-muted, #585f73)', margin: '4px 0 0 0' }}>
+          <p style={{ fontSize: '12.5px', color: 'var(--text-muted, #929283)', margin: '4px 0 0 0' }}>
             Configure how your transactional emails appear in recipient inboxes
           </p>
         </div>
@@ -180,7 +180,7 @@ export function ClientProfile() {
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '18px' }}>
             {/* Company Name */}
             <div>
-              <label style={{ display: 'block', fontSize: '12px', fontWeight: 500, color: 'var(--text-secondary, #9a9a9f)', marginBottom: '6px' }}>
+              <label style={{ display: 'block', fontSize: '12px', fontWeight: 500, color: 'var(--text-secondary, #929283)', marginBottom: '6px' }}>
                 Company / Organization Name
               </label>
               <input
@@ -192,10 +192,10 @@ export function ClientProfile() {
                 style={{
                   width: '100%',
                   padding: '10px 14px',
-                  backgroundColor: '#0f0f11',
-                  border: '1px solid var(--border-input, #232325)',
+                  backgroundColor: '#090A08',
+                  border: '1px solid var(--border-input, #292B23)',
                   borderRadius: '8px',
-                  color: '#ffffff',
+                  color: '#EAE9DE',
                   fontSize: '13px',
                   outline: 'none',
                 }}
@@ -204,7 +204,7 @@ export function ClientProfile() {
 
             {/* From Name */}
             <div>
-              <label style={{ display: 'block', fontSize: '12px', fontWeight: 500, color: 'var(--text-secondary, #9a9a9f)', marginBottom: '6px' }}>
+              <label style={{ display: 'block', fontSize: '12px', fontWeight: 500, color: 'var(--text-secondary, #929283)', marginBottom: '6px' }}>
                 Sender Display Name (From Name)
               </label>
               <input
@@ -216,22 +216,22 @@ export function ClientProfile() {
                 style={{
                   width: '100%',
                   padding: '10px 14px',
-                  backgroundColor: '#0f0f11',
-                  border: '1px solid var(--border-input, #232325)',
+                  backgroundColor: '#090A08',
+                  border: '1px solid var(--border-input, #292B23)',
                   borderRadius: '8px',
-                  color: '#ffffff',
+                  color: '#EAE9DE',
                   fontSize: '13px',
                   outline: 'none',
                 }}
               />
-              <span style={{ fontSize: '11px', color: 'var(--text-muted, #71717a)', marginTop: '4px', display: 'block' }}>
+              <span style={{ fontSize: '11px', color: 'var(--text-muted, #929283)', marginTop: '4px', display: 'block' }}>
                 Appears as "{fromName || companyName || 'Client'} via NotifyHub"
               </span>
             </div>
 
             {/* Reply-To Email */}
             <div>
-              <label style={{ display: 'block', fontSize: '12px', fontWeight: 500, color: 'var(--text-secondary, #9a9a9f)', marginBottom: '6px' }}>
+              <label style={{ display: 'block', fontSize: '12px', fontWeight: 500, color: 'var(--text-secondary, #929283)', marginBottom: '6px' }}>
                 Reply-To Email Address
               </label>
               <input
@@ -242,15 +242,15 @@ export function ClientProfile() {
                 style={{
                   width: '100%',
                   padding: '10px 14px',
-                  backgroundColor: '#0f0f11',
-                  border: '1px solid var(--border-input, #232325)',
+                  backgroundColor: '#090A08',
+                  border: '1px solid var(--border-input, #292B23)',
                   borderRadius: '8px',
-                  color: '#ffffff',
+                  color: '#EAE9DE',
                   fontSize: '13px',
                   outline: 'none',
                 }}
               />
-              <span style={{ fontSize: '11px', color: 'var(--text-muted, #71717a)', marginTop: '4px', display: 'block' }}>
+              <span style={{ fontSize: '11px', color: 'var(--text-muted, #929283)', marginTop: '4px', display: 'block' }}>
                 Where customer replies will be directed
               </span>
             </div>
@@ -260,22 +260,22 @@ export function ClientProfile() {
           <div
             style={{
               padding: '14px 18px',
-              backgroundColor: 'var(--bg-surface-elevated, #18181a)',
+              backgroundColor: 'var(--bg-surface-elevated, #090A08)',
               borderRadius: '10px',
-              border: '1px solid var(--border-subtle, #232325)',
+              border: '1px solid var(--border-subtle, #292B23)',
               display: 'flex',
               flexDirection: 'column',
               gap: '6px',
             }}
           >
-            <div style={{ fontSize: '11.5px', textTransform: 'uppercase', letterSpacing: '0.05em', color: 'var(--text-muted, #71717a)' }}>
+            <div style={{ fontSize: '11.5px', textTransform: 'uppercase', letterSpacing: '0.05em', color: 'var(--text-muted, #929283)' }}>
               Live Email Header Preview
             </div>
-            <div style={{ fontSize: '13px', color: '#f1f3f9', fontFamily: 'monospace' }}>
+            <div style={{ fontSize: '13px', color: '#EAE9DE', fontFamily: 'monospace' }}>
               <strong>From:</strong> "{fromName || companyName || 'Client'} via NotifyHub" &lt;{senderEmail}&gt;
             </div>
             {replyToEmail && (
-              <div style={{ fontSize: '13px', color: '#f1f3f9', fontFamily: 'monospace' }}>
+              <div style={{ fontSize: '13px', color: '#EAE9DE', fontFamily: 'monospace' }}>
                 <strong>Reply-To:</strong> &lt;{replyToEmail}&gt;
               </div>
             )}

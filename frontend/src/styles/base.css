@@ -9,6 +9,7 @@
 
 html, body {
   height: 100%;
+  background-color: var(--color-page);
 }
 
 body {
@@ -34,7 +35,7 @@ a {
 
 /* Typography Helpers */
 h1, h2, h3, h4, h5, h6 {
-  color: #ffffff;
+  color: #EAE9DE;
   font-weight: 600;
   letter-spacing: -0.01em;
 }
@@ -84,16 +85,16 @@ p {
   cursor: not-allowed;
 }
 
-/* Primary: Light fill on dark canvas (Google AI Studio aesthetic) */
+/* Primary: Olive fill on pure black canvas */
 .btn-primary {
-  background-color: #ffffff;
-  color: #0b0b0c;
-  border-color: #ffffff;
+  background-color: #A3A66B;
+  color: #000000;
+  border-color: #A3A66B;
 }
 
 .btn-primary:hover:not(:disabled) {
-  background-color: #e5e5e7;
-  border-color: #e5e5e7;
+  background-color: #B4B77C;
+  border-color: #B4B77C;
 }
 
 /* Secondary: Outline pill */
@@ -105,7 +106,7 @@ p {
 
 .btn-secondary:hover:not(:disabled) {
   background-color: var(--color-card-hover);
-  border-color: #38383c;
+  border-color: #A3A66B;
 }
 
 .btn-danger {
@@ -141,7 +142,7 @@ p {
 .form-input {
   width: 100%;
   padding: 12px 18px;
-  background-color: #0d0d0e;
+  background-color: #090A08;
   border: 1px solid var(--color-border);
   border-radius: var(--radius-pill);
   color: var(--color-text);
@@ -152,11 +153,11 @@ p {
 }
 
 .form-input:focus {
-  border-color: #636369;
+  border-color: #A3A66B;
 }
 
 .form-input::placeholder {
-  color: #5a5a60;
+  color: #929283;
 }
 
 .form-hint {
@@ -253,7 +254,7 @@ p {
 }
 
 .table tr:hover td {
-  background-color: rgba(255, 255, 255, 0.015);
+  background-color: rgba(234, 233, 222, 0.025);
 }
 
 /* Modal */
@@ -291,13 +292,13 @@ p {
 }
 
 .toast {
-  background-color: #1a1a1c;
-  color: #ffffff;
+  background-color: #11130F;
+  color: #EAE9DE;
   border: 1px solid var(--color-border);
   border-radius: var(--radius-pill);
   padding: 10px 20px;
   font-size: 13px;
-  box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.6);
   display: flex;
   align-items: center;
   gap: 10px;
@@ -319,12 +320,12 @@ p {
 
 /* Code block snippet */
 .code-box {
-  background-color: #0b0b0c;
+  background-color: #090A08;
   border: 1px solid var(--color-border);
   border-radius: var(--radius-inner);
   padding: 12px 16px;
   font-family: var(--font-mono);
   font-size: 13px;
-  color: #ececec;
+  color: #EAE9DE;
   word-break: break-all;
 }

@@ -282,10 +282,10 @@ func main() {
             <button onClick={copyCode} className="landing-copy-btn">
               {copied ? (
                 <>
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10b981" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#A3A66B" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                     <polyline points="20 6 9 17 4 12" />
                   </svg>
-                  <span style={{ color: '#10b981' }}>Copied!</span>
+                  <span style={{ color: '#A3A66B' }}>Copied!</span>
                 </>
               ) : (
                 <>
@@ -303,7 +303,7 @@ func main() {
             <div className="landing-code-pane">
               <div className="landing-code-pane-label">
                 <span>Request Payload</span>
-                <span style={{ color: '#60a5fa' }}>POST /api/events</span>
+                <span style={{ color: '#A3A66B' }}>POST /api/events</span>
               </div>
               <pre className="landing-code-pre">{codeSnippets[activeTab]}</pre>
             </div>
@@ -313,7 +313,7 @@ func main() {
                 <span>Synchronous Response</span>
                 <span style={{ color: '#34d399' }}>HTTP 202 Accepted</span>
               </div>
-              <pre className="landing-code-pre" style={{ color: '#94a3b8' }}>
+              <pre className="landing-code-pre" style={{ color: '#929283' }}>
                 {responseJson}
               </pre>
             </div>
@@ -478,10 +478,10 @@ func main() {
             <p className="landing-plan-desc">Free tier for development and early stage apps</p>
 
             <div style={{ marginBottom: '24px' }}>
-              <span style={{ fontSize: '32px', fontWeight: 700, color: '#ffffff', fontFamily: 'var(--font-mono, monospace)', letterSpacing: '-0.02em' }}>
+              <span style={{ fontSize: '32px', fontWeight: 700, color: '#EAE9DE', fontFamily: 'var(--font-mono, monospace)', letterSpacing: '-0.02em' }}>
                 ₹0
               </span>
-              <span style={{ fontSize: '13px', color: 'var(--color-muted, #9a9a9f)', marginLeft: '6px' }}>
+              <span style={{ fontSize: '13px', color: 'var(--color-muted, #929283)', marginLeft: '6px' }}>
                 /month
               </span>
             </div>
@@ -513,10 +513,10 @@ func main() {
             <p className="landing-plan-desc">Growing businesses requiring higher daily sending throughput</p>
 
             <div style={{ marginBottom: '24px' }}>
-              <span style={{ fontSize: '32px', fontWeight: 700, color: '#ffffff', fontFamily: 'var(--font-mono, monospace)', letterSpacing: '-0.02em' }}>
+              <span style={{ fontSize: '32px', fontWeight: 700, color: '#EAE9DE', fontFamily: 'var(--font-mono, monospace)', letterSpacing: '-0.02em' }}>
                 ₹2,499
               </span>
-              <span style={{ fontSize: '13px', color: 'var(--color-muted, #9a9a9f)', marginLeft: '6px' }}>
+              <span style={{ fontSize: '13px', color: 'var(--color-muted, #929283)', marginLeft: '6px' }}>
                 /month
               </span>
             </div>
@@ -547,10 +547,10 @@ func main() {
             <p className="landing-plan-desc">Large scale transactional email volume with dedicated rate ceilings</p>
 
             <div style={{ marginBottom: '24px' }}>
-              <span style={{ fontSize: '32px', fontWeight: 700, color: '#ffffff', fontFamily: 'var(--font-mono, monospace)', letterSpacing: '-0.02em' }}>
+              <span style={{ fontSize: '32px', fontWeight: 700, color: '#EAE9DE', fontFamily: 'var(--font-mono, monospace)', letterSpacing: '-0.02em' }}>
                 ₹9,999
               </span>
-              <span style={{ fontSize: '13px', color: 'var(--color-muted, #9a9a9f)', marginLeft: '6px' }}>
+              <span style={{ fontSize: '13px', color: 'var(--color-muted, #929283)', marginLeft: '6px' }}>
                 /month
               </span>
             </div>
@@ -598,7 +598,7 @@ func main() {
         <div className="landing-footer-inner">
           <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
             <LogoMark size={24} />
-            <span style={{ fontWeight: '600', color: '#ffffff', fontSize: '14px' }}>NotifyHub</span>
+            <span style={{ fontWeight: '600', color: '#EAE9DE', fontSize: '14px' }}>NotifyHub</span>
           </div>
 
           <div className="landing-footer-links">

@@ -162,10 +162,10 @@ export function AdminSettings() {
       {/* Header matching mockup 16_admin_settings.png */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '16px' }}>
         <div>
-          <h1 style={{ fontSize: '24px', fontWeight: 700, color: '#ffffff', letterSpacing: '-0.02em', margin: 0 }}>
+          <h1 style={{ fontSize: '24px', fontWeight: 700, color: '#EAE9DE', letterSpacing: '-0.02em', margin: 0 }}>
             Settings
           </h1>
-          <p style={{ fontSize: '14px', color: 'var(--text-secondary, #8c93a7)', margin: '6px 0 0 0' }}>
+          <p style={{ fontSize: '14px', color: 'var(--text-secondary, #929283)', margin: '6px 0 0 0' }}>
             Defaults and safety settings for the whole platform.
           </p>
         </div>
@@ -186,8 +186,8 @@ export function AdminSettings() {
             onClick={handleSaveChanges}
             disabled={saving}
             style={{
-              backgroundColor: '#ffffff',
-              color: '#0a0d14',
+              backgroundColor: '#A3A66B',
+              color: '#000000',
               border: 'none',
               borderRadius: '9999px',
               padding: '8px 22px',
@@ -214,8 +214,8 @@ export function AdminSettings() {
         {/* Card 1: Defaults for new clients */}
         <div
           style={{
-            backgroundColor: 'var(--bg-surface-card, #12141a)',
-            border: '1px solid var(--border-subtle, #1f232f)',
+            backgroundColor: 'var(--bg-surface-card, #11130F)',
+            border: '1px solid var(--border-subtle, #292B23)',
             borderRadius: '16px',
             padding: '24px',
             display: 'flex',
@@ -223,12 +223,12 @@ export function AdminSettings() {
             gap: '18px',
           }}
         >
-          <h3 style={{ fontSize: '15px', fontWeight: 600, color: '#ffffff', margin: 0 }}>
+          <h3 style={{ fontSize: '15px', fontWeight: 600, color: '#EAE9DE', margin: 0 }}>
             Defaults for new clients
           </h3>
 
           <div>
-            <label style={{ display: 'block', fontSize: '12px', color: 'var(--text-secondary, #8c93a7)', marginBottom: '6px' }}>
+            <label style={{ display: 'block', fontSize: '12px', color: 'var(--text-secondary, #929283)', marginBottom: '6px' }}>
               Requests per second
             </label>
             <input
@@ -237,12 +237,12 @@ export function AdminSettings() {
               value={requestsPerSec}
               onChange={(e) => setRequestsPerSec(e.target.value)}
               placeholder="50"
-              style={{ backgroundColor: '#0f0f11', color: 'var(--text-main, #ececec)', border: '1px solid var(--border-input, #232325)' }}
+              style={{ backgroundColor: '#090A08', color: 'var(--text-main, #EAE9DE)', border: '1px solid var(--border-input, #292B23)' }}
             />
           </div>
 
           <div>
-            <label style={{ display: 'block', fontSize: '12px', color: 'var(--text-secondary, #9a9a9f)', marginBottom: '6px' }}>
+            <label style={{ display: 'block', fontSize: '12px', color: 'var(--text-secondary, #929283)', marginBottom: '6px' }}>
               Sending speed (emails per second)
             </label>
             <input
@@ -251,12 +251,12 @@ export function AdminSettings() {
               value={sendingSpeed}
               onChange={(e) => setSendingSpeed(e.target.value)}
               placeholder="20"
-              style={{ backgroundColor: '#0f0f11', color: 'var(--text-main, #ececec)', border: '1px solid var(--border-input, #232325)' }}
+              style={{ backgroundColor: '#090A08', color: 'var(--text-main, #EAE9DE)', border: '1px solid var(--border-input, #292B23)' }}
             />
           </div>
 
           <div>
-            <label style={{ display: 'block', fontSize: '12px', color: 'var(--text-secondary, #9a9a9f)', marginBottom: '6px' }}>
+            <label style={{ display: 'block', fontSize: '12px', color: 'var(--text-secondary, #929283)', marginBottom: '6px' }}>
               Retry after
             </label>
             <input
@@ -265,7 +265,7 @@ export function AdminSettings() {
               value={retryAfter}
               onChange={(e) => setRetryAfter(e.target.value)}
               placeholder="5s, 10s, 20s, 40s"
-              style={{ backgroundColor: '#0f0f11', color: 'var(--text-main, #ececec)', border: '1px solid var(--border-input, #232325)' }}
+              style={{ backgroundColor: '#090A08', color: 'var(--text-main, #EAE9DE)', border: '1px solid var(--border-input, #292B23)' }}
             />
           </div>
         </div>
@@ -273,8 +273,8 @@ export function AdminSettings() {
         {/* Card 2: Mail server */}
         <div
           style={{
-            backgroundColor: 'var(--bg-surface-card, #12141a)',
-            border: '1px solid var(--border-subtle, #1f232f)',
+            backgroundColor: 'var(--bg-surface-card, #11130F)',
+            border: '1px solid var(--border-subtle, #292B23)',
             borderRadius: '16px',
             padding: '24px',
             display: 'flex',
@@ -282,12 +282,12 @@ export function AdminSettings() {
             gap: '18px',
           }}
         >
-          <h3 style={{ fontSize: '15px', fontWeight: 600, color: '#ffffff', margin: 0 }}>
+          <h3 style={{ fontSize: '15px', fontWeight: 600, color: '#EAE9DE', margin: 0 }}>
             Mail server
           </h3>
 
           <div>
-            <label style={{ display: 'block', fontSize: '12px', color: 'var(--text-secondary, #9a9a9f)', marginBottom: '6px' }}>
+            <label style={{ display: 'block', fontSize: '12px', color: 'var(--text-secondary, #929283)', marginBottom: '6px' }}>
               Host
             </label>
             <input
@@ -296,12 +296,12 @@ export function AdminSettings() {
               value={host}
               onChange={(e) => setHost(e.target.value)}
               placeholder="smtp.example.com"
-              style={{ backgroundColor: '#0f0f11', color: 'var(--text-main, #ececec)', border: '1px solid var(--border-input, #232325)' }}
+              style={{ backgroundColor: '#090A08', color: 'var(--text-main, #EAE9DE)', border: '1px solid var(--border-input, #292B23)' }}
             />
           </div>
 
           <div>
-            <label style={{ display: 'block', fontSize: '12px', color: 'var(--text-secondary, #9a9a9f)', marginBottom: '6px' }}>
+            <label style={{ display: 'block', fontSize: '12px', color: 'var(--text-secondary, #929283)', marginBottom: '6px' }}>
               Port
             </label>
             <input
@@ -310,12 +310,12 @@ export function AdminSettings() {
               value={port}
               onChange={(e) => setPort(e.target.value)}
               placeholder="587"
-              style={{ backgroundColor: '#0f0f11', color: 'var(--text-main, #ececec)', border: '1px solid var(--border-input, #232325)' }}
+              style={{ backgroundColor: '#090A08', color: 'var(--text-main, #EAE9DE)', border: '1px solid var(--border-input, #292B23)' }}
             />
           </div>
 
           <div>
-            <label style={{ display: 'block', fontSize: '12px', color: 'var(--text-secondary, #9a9a9f)', marginBottom: '6px' }}>
+            <label style={{ display: 'block', fontSize: '12px', color: 'var(--text-secondary, #929283)', marginBottom: '6px' }}>
               From address
             </label>
             <input
@@ -324,7 +324,7 @@ export function AdminSettings() {
               value={fromAddress}
               onChange={(e) => setFromAddress(e.target.value)}
               placeholder="no-reply@notifyhub.example"
-              style={{ backgroundColor: '#0f0f11', color: 'var(--text-main, #ececec)', border: '1px solid var(--border-input, #232325)' }}
+              style={{ backgroundColor: '#090A08', color: 'var(--text-main, #EAE9DE)', border: '1px solid var(--border-input, #292B23)' }}
             />
           </div>
         </div>
@@ -332,8 +332,8 @@ export function AdminSettings() {
         {/* Card 3: Admin key */}
         <div
           style={{
-            backgroundColor: 'var(--bg-surface-card, #12141a)',
-            border: '1px solid var(--border-subtle, #1f232f)',
+            backgroundColor: 'var(--bg-surface-card, #11130F)',
+            border: '1px solid var(--border-subtle, #292B23)',
             borderRadius: '16px',
             padding: '24px',
             display: 'flex',
@@ -343,10 +343,10 @@ export function AdminSettings() {
           }}
         >
           <div>
-            <h3 style={{ fontSize: '15px', fontWeight: 600, color: '#ffffff', margin: '0 0 6px 0' }}>
+            <h3 style={{ fontSize: '15px', fontWeight: 600, color: '#EAE9DE', margin: '0 0 6px 0' }}>
               Admin key
             </h3>
-            <p style={{ fontSize: '13px', color: 'var(--text-secondary, #8c93a7)', margin: 0 }}>
+            <p style={{ fontSize: '13px', color: 'var(--text-secondary, #929283)', margin: 0 }}>
               Rotating it signs out everyone using the old one.
             </p>
           </div>
@@ -357,9 +357,9 @@ export function AdminSettings() {
               onClick={handleRotateKey}
               disabled={rotatingKey}
               style={{
-                backgroundColor: '#18181a',
-                color: '#ffffff',
-                border: '1px solid #232325',
+                backgroundColor: '#090A08',
+                color: '#EAE9DE',
+                border: '1px solid #292B23',
                 borderRadius: '8px',
                 padding: '8px 18px',
                 fontSize: '13px',
@@ -379,7 +379,7 @@ export function AdminSettings() {
                 padding: '12px',
                 borderRadius: '8px',
                 fontSize: '12px',
-                color: '#ffffff',
+                color: '#EAE9DE',
               }}
             >
               <div style={{ color: '#10b981', fontWeight: 600, marginBottom: '4px' }}>
@@ -395,8 +395,8 @@ export function AdminSettings() {
         {/* Card 4: Maintenance mode */}
         <div
           style={{
-            backgroundColor: 'var(--bg-surface-card, #12141a)',
-            border: '1px solid var(--border-subtle, #1f232f)',
+            backgroundColor: 'var(--bg-surface-card, #11130F)',
+            border: '1px solid var(--border-subtle, #292B23)',
             borderRadius: '16px',
             padding: '24px',
             display: 'flex',
@@ -406,10 +406,10 @@ export function AdminSettings() {
           }}
         >
           <div>
-            <h3 style={{ fontSize: '15px', fontWeight: 600, color: '#ffffff', margin: '0 0 6px 0' }}>
+            <h3 style={{ fontSize: '15px', fontWeight: 600, color: '#EAE9DE', margin: '0 0 6px 0' }}>
               Maintenance mode
             </h3>
-            <p style={{ fontSize: '13px', color: 'var(--text-secondary, #8c93a7)', margin: 0 }}>
+            <p style={{ fontSize: '13px', color: 'var(--text-secondary, #929283)', margin: 0 }}>
               Pause all new emails while you work.
             </p>
           </div>
@@ -424,7 +424,7 @@ export function AdminSettings() {
               position: 'relative',
               width: '46px',
               height: '26px',
-              backgroundColor: maintenanceMode ? '#10b981' : '#27272a',
+              backgroundColor: maintenanceMode ? '#A3A66B' : '#292B23',
               borderRadius: '9999px',
               border: 'none',
               cursor: 'pointer',
@@ -440,7 +440,7 @@ export function AdminSettings() {
                 left: maintenanceMode ? '23px' : '3px',
                 width: '20px',
                 height: '20px',
-                backgroundColor: '#ffffff',
+                backgroundColor: maintenanceMode ? '#000000' : '#EAE9DE',
                 borderRadius: '50%',
                 transition: 'left 0.2s ease',
                 boxShadow: '0 1px 3px rgba(0,0,0,0.4)',
@@ -458,7 +458,7 @@ export function AdminSettings() {
           style={{
             background: 'none',
             border: 'none',
-            color: 'var(--text-secondary, #8c93a7)',
+            color: 'var(--text-secondary, #929283)',
             fontSize: '13px',
             cursor: 'pointer',
             padding: 0,
@@ -482,16 +482,16 @@ export function AdminSettings() {
             {/* Test Connection */}
             <div
               style={{
-                backgroundColor: 'var(--bg-surface-card, #12141a)',
-                border: '1px solid var(--border-subtle, #1f232f)',
+                backgroundColor: 'var(--bg-surface-card, #11130F)',
+                border: '1px solid var(--border-subtle, #292B23)',
                 borderRadius: '16px',
                 padding: '20px',
               }}
             >
-              <h4 style={{ fontSize: '14px', fontWeight: 600, color: '#ffffff', margin: '0 0 8px 0' }}>
+              <h4 style={{ fontSize: '14px', fontWeight: 600, color: '#EAE9DE', margin: '0 0 8px 0' }}>
                 Test Connection
               </h4>
-              <p style={{ fontSize: '12px', color: 'var(--text-muted, #64748b)', margin: '0 0 14px 0' }}>
+              <p style={{ fontSize: '12px', color: 'var(--text-muted, #929283)', margin: '0 0 14px 0' }}>
                 Probe network socket reachability to your SMTP or provider host.
               </p>
               <button
@@ -515,13 +515,13 @@ export function AdminSettings() {
             {/* Send Test Email */}
             <div
               style={{
-                backgroundColor: 'var(--bg-surface-card, #12141a)',
-                border: '1px solid var(--border-subtle, #1f232f)',
+                backgroundColor: 'var(--bg-surface-card, #11130F)',
+                border: '1px solid var(--border-subtle, #292B23)',
                 borderRadius: '16px',
                 padding: '20px',
               }}
             >
-              <h4 style={{ fontSize: '14px', fontWeight: 600, color: '#ffffff', margin: '0 0 8px 0' }}>
+              <h4 style={{ fontSize: '14px', fontWeight: 600, color: '#EAE9DE', margin: '0 0 8px 0' }}>
                 Send Diagnostic Email
               </h4>
               <form onSubmit={handleSendTestEmail} style={{ display: 'flex', gap: '8px', marginTop: '10px' }}>
@@ -531,7 +531,7 @@ export function AdminSettings() {
                   placeholder="admin@example.com"
                   value={testRecipient}
                   onChange={(e) => setTestRecipient(e.target.value)}
-                  style={{ flex: 1, fontSize: '13px', backgroundColor: '#0f0f11', color: 'var(--text-main, #ececec)', border: '1px solid var(--border-input, #232325)' }}
+                  style={{ flex: 1, fontSize: '13px', backgroundColor: '#090A08', color: 'var(--text-main, #EAE9DE)', border: '1px solid var(--border-input, #292B23)' }}
                   required
                 />
                 <button

@@ -20,9 +20,9 @@ export function RateLimitChart({
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
-          color: 'var(--text-muted, #585f73)',
+          color: 'var(--text-muted, #929283)',
           fontSize: '13px',
-          border: '1px dashed var(--border-subtle, #1f232f)',
+          border: '1px dashed var(--border-subtle, #292B23)',
           borderRadius: 'var(--radius-md, 12px)',
         }}
       >
@@ -91,13 +91,13 @@ export function RateLimitChart({
                 y1={y}
                 x2={width - paddingX}
                 y2={y}
-                stroke="#232325"
+                stroke="#292B23"
                 strokeWidth="1"
               />
               <text
                 x={paddingX - 10}
                 y={y + 4}
-                fill="#71717a"
+                fill="#929283"
                 fontSize="11"
                 textAnchor="end"
               >
@@ -131,7 +131,7 @@ export function RateLimitChart({
         <path
           d={pathD}
           fill="none"
-          stroke="#3b82f6"
+          stroke="#A3A66B"
           strokeWidth="2"
           strokeLinecap="round"
           strokeLinejoin="round"
@@ -154,8 +154,8 @@ export function RateLimitChart({
                 cx={pt.x}
                 cy={pt.y}
                 r={has429 ? 5 : (hoverIndex === i ? 4 : 2.5)}
-                fill={has429 ? '#ef4444' : '#3b82f6'}
-                stroke={has429 ? '#ffffff' : '#141415'}
+                fill={has429 ? '#ef4444' : '#A3A66B'}
+                stroke={has429 ? '#EAE9DE' : '#11130F'}
                 strokeWidth={has429 ? '2' : '1'}
               />
 
@@ -182,7 +182,7 @@ export function RateLimitChart({
             y1={paddingY}
             x2={activeItem.x}
             y2={height - paddingY}
-            stroke="rgba(255, 255, 255, 0.25)"
+            stroke="rgba(234, 233, 222, 0.25)"
             strokeWidth="1"
             strokeDasharray="2 2"
           />
@@ -198,18 +198,18 @@ export function RateLimitChart({
             top: `${Math.max(8, (activeItem.y / height) * 100 - 20)}%`,
             transform: 'translate(-50%, -100%)',
             pointerEvents: 'none',
-            backgroundColor: '#18181a',
-            border: '1px solid #232325',
+            backgroundColor: '#11130F',
+            border: '1px solid #292B23',
             borderRadius: '6px',
             padding: '8px 12px',
             fontSize: '11px',
-            color: '#ffffff',
-            boxShadow: '0 4px 12px rgba(0,0,0,0.5)',
+            color: '#EAE9DE',
+            boxShadow: '0 4px 12px rgba(0,0,0,0.6)',
             whiteSpace: 'nowrap',
             zIndex: 10,
           }}
         >
-          <div style={{ color: 'var(--text-secondary, #9a9a9f)', marginBottom: '2px' }}>
+          <div style={{ color: 'var(--text-secondary, #929283)', marginBottom: '2px' }}>
             {formatDate(activeItem.data.date)}
           </div>
           <div style={{ fontWeight: 600 }}>

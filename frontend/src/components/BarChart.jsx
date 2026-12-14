@@ -8,8 +8,8 @@ import { formatDate, formatTime } from '../utils/date'
 export function BarChart({
   data = [],
   height = 220,
-  barColor = '#3b82f6',
-  hoverColor = '#60a5fa',
+  barColor = '#A3A66B',
+  hoverColor = '#B8BB7E',
   unit = 'emails',
   emptyMessage = 'No email activity recorded for this period.',
 }) {
@@ -30,9 +30,9 @@ export function BarChart({
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
-          color: 'var(--text-muted, #71717a)',
+          color: 'var(--text-muted, #929283)',
           fontSize: '13px',
-          border: '1px dashed var(--border-subtle, #232325)',
+          border: '1px dashed var(--border-subtle, #292B23)',
           borderRadius: 'var(--radius-md, 12px)',
         }}
       >
@@ -104,14 +104,14 @@ export function BarChart({
                 y1={y}
                 x2={width - paddingX}
                 y2={y}
-                stroke="#232325"
+                stroke="#292B23"
                 strokeWidth="1"
                 strokeDasharray={i === 0 ? 'none' : '3 3'}
               />
               <text
                 x={paddingX - 10}
                 y={y + 4}
-                fill="#71717a"
+                fill="#929283"
                 fontSize="11"
                 textAnchor="end"
                 fontFamily="sans-serif"
@@ -169,20 +169,20 @@ export function BarChart({
             top: `${Math.max(6, (getY(activeItem.value) / height) * 100 - 20)}%`,
             transform: 'translate(-50%, -100%)',
             pointerEvents: 'none',
-            backgroundColor: '#18181a',
-            border: '1px solid #232325',
+            backgroundColor: '#11130F',
+            border: '1px solid #292B23',
             borderRadius: '6px',
             padding: '6px 10px',
             fontSize: '11px',
-            color: '#ffffff',
-            boxShadow: '0 4px 12px rgba(0,0,0,0.5)',
+            color: '#EAE9DE',
+            boxShadow: '0 4px 12px rgba(0,0,0,0.6)',
             whiteSpace: 'nowrap',
             zIndex: 10,
           }}
         >
-          <div style={{ color: 'var(--text-secondary, #9a9a9f)', marginBottom: '2px' }}>{tooltipLabel}</div>
+          <div style={{ color: 'var(--text-secondary, #929283)', marginBottom: '2px' }}>{tooltipLabel}</div>
           <div style={{ fontWeight: 600 }}>
-            {activeItem.value.toLocaleString()} <span style={{ color: 'var(--text-secondary, #9a9a9f)', fontWeight: 400 }}>{unit}</span>
+            {activeItem.value.toLocaleString()} <span style={{ color: 'var(--text-secondary, #929283)', fontWeight: 400 }}>{unit}</span>
           </div>
         </div>
       )}

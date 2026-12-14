@@ -202,7 +202,7 @@ export function ApiKeys() {
               gap: '14px',
             }}
           >
-            <div style={{ fontSize: '15px', color: '#ffffff', fontWeight: 500 }}>
+            <div style={{ fontSize: '15px', color: '#EAE9DE', fontWeight: 500 }}>
               You have no keys yet. Create one to start sending emails.
             </div>
             <button className="btn btn-primary btn-sm" onClick={handleOpenCreate}>
@@ -233,7 +233,7 @@ export function ApiKeys() {
                         transition: 'opacity 0.15s ease',
                       }}
                     >
-                      <td style={{ fontWeight: 500, color: isRevoked ? 'var(--color-muted)' : '#ffffff' }}>
+                      <td style={{ fontWeight: 500, color: isRevoked ? 'var(--color-muted)' : '#EAE9DE' }}>
                         {k.name}
                       </td>
                       <td style={{ fontFamily: 'var(--font-mono)', fontSize: '13px', letterSpacing: '0.02em' }}>
@@ -328,7 +328,7 @@ export function ApiKeys() {
                       fontSize: '13px',
                       padding: '14px 16px',
                       wordBreak: 'break-all',
-                      border: '1px solid #38383e',
+                      border: '1px solid #292B23',
                     }}
                   >
                     {createdKey?.api_key}
@@ -361,11 +361,11 @@ export function ApiKeys() {
                     id="savedConfirm"
                     checked={hasSavedKey}
                     onChange={(e) => setHasSavedKey(e.target.checked)}
-                    style={{ width: '16px', height: '16px', cursor: 'pointer', accentColor: '#ffffff' }}
+                    style={{ width: '16px', height: '16px', cursor: 'pointer', accentColor: '#A3A66B' }}
                   />
                   <label
                     htmlFor="savedConfirm"
-                    style={{ fontSize: '13px', cursor: 'pointer', color: '#ffffff' }}
+                    style={{ fontSize: '13px', cursor: 'pointer', color: '#EAE9DE' }}
                   >
                     I have saved my key
                   </label>
@@ -391,7 +391,7 @@ export function ApiKeys() {
       {keyToRevoke && (
         <div className="modal-backdrop">
           <div className="modal-card">
-            <h2 style={{ marginBottom: '8px', color: '#ffffff' }}>Revoke API key</h2>
+            <h2 style={{ marginBottom: '8px', color: '#EAE9DE' }}>Revoke API key</h2>
             <p style={{ fontSize: '14px', marginBottom: '24px', lineHeight: 1.5 }}>
               Revoke key <strong>{keyToRevoke.name}</strong>? Apps using it will stop working straight away.
             </p>
@@ -412,7 +412,7 @@ export function ApiKeys() {
                 disabled={revoking}
                 style={{
                   backgroundColor: 'var(--color-red)',
-                  color: '#ffffff',
+                  color: '#000000',
                   borderColor: 'var(--color-red)',
                 }}
               >

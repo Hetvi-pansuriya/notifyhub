@@ -56,7 +56,7 @@ export function ClientDashboard({ onOpenDeliveryModal }) {
 
         setSummary(sumRes || {})
         setSeriesData(Array.isArray(serRes) ? serRes : (serRes?.series || []))
-        setFailedDeliveries(failRes?.items || [])
+        setFailedDeliveries(Array.isArray(failRes) ? failRes : (failRes?.items || []))
         setLoading(false)
       } catch (err) {
         if (!silent) {
@@ -119,10 +119,10 @@ export function ClientDashboard({ onOpenDeliveryModal }) {
       {/* Page Header */}
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '12px' }}>
         <div>
-          <h1 style={{ fontSize: '22px', fontWeight: 700, color: '#ffffff', letterSpacing: '-0.02em', margin: 0 }}>
+          <h1 style={{ fontSize: '22px', fontWeight: 700, color: '#EAE9DE', letterSpacing: '-0.02em', margin: 0 }}>
             Dashboard
           </h1>
-          <p style={{ fontSize: '13px', color: 'var(--text-muted, #585f73)', margin: '4px 0 0 0' }}>
+          <p style={{ fontSize: '13px', color: 'var(--text-muted, #929283)', margin: '4px 0 0 0' }}>
             Real-time delivery telemetry for today ({userTimezone})
           </p>
         </div>
@@ -190,18 +190,18 @@ export function ClientDashboard({ onOpenDeliveryModal }) {
       {/* Hourly Requests Today Chart Card */}
       <div
         style={{
-          backgroundColor: 'var(--bg-surface-card, #12141a)',
-          border: '1px solid var(--border-subtle, #1f232f)',
+          backgroundColor: 'var(--bg-surface-card, #11130F)',
+          border: '1px solid var(--border-subtle, #292B23)',
           borderRadius: 'var(--radius-lg, 16px)',
           padding: '24px',
         }}
       >
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '18px' }}>
           <div>
-            <h2 style={{ fontSize: '15px', fontWeight: 600, color: '#ffffff', margin: 0 }}>
+            <h2 style={{ fontSize: '15px', fontWeight: 600, color: '#EAE9DE', margin: 0 }}>
               Requests today
             </h2>
-            <p style={{ fontSize: '12px', color: 'var(--text-muted, #585f73)', margin: '2px 0 0 0' }}>
+            <p style={{ fontSize: '12px', color: 'var(--text-muted, #929283)', margin: '2px 0 0 0' }}>
               Hourly event intake volume across 24 hours ({userTimezone})
             </p>
           </div>
@@ -210,7 +210,7 @@ export function ClientDashboard({ onOpenDeliveryModal }) {
         <LineChart
           data={seriesData}
           height={240}
-          strokeColor="#3b82f6"
+          strokeColor="#A3A66B"
           unit="requests"
           emptyMessage="No request events recorded today yet."
         />
@@ -219,23 +219,23 @@ export function ClientDashboard({ onOpenDeliveryModal }) {
       {/* Failed Deliveries Table Card */}
       <div
         style={{
-          backgroundColor: 'var(--bg-surface-card, #12141a)',
-          border: '1px solid var(--border-subtle, #1f232f)',
+          backgroundColor: 'var(--bg-surface-card, #11130F)',
+          border: '1px solid var(--border-subtle, #292B23)',
           borderRadius: 'var(--radius-lg, 16px)',
           padding: '24px',
         }}
       >
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '16px' }}>
           <div>
-            <h2 style={{ fontSize: '15px', fontWeight: 600, color: '#ffffff', margin: 0 }}>
+            <h2 style={{ fontSize: '15px', fontWeight: 600, color: '#EAE9DE', margin: 0 }}>
               Failed Deliveries
             </h2>
-            <p style={{ fontSize: '12px', color: 'var(--text-muted, #585f73)', margin: '2px 0 0 0' }}>
+            <p style={{ fontSize: '12px', color: 'var(--text-muted, #929283)', margin: '2px 0 0 0' }}>
               Deliveries that exhausted all retry attempts or failed fatally
             </p>
           </div>
           {failedDeliveries.length > 0 && (
-            <span style={{ fontSize: '12px', color: 'var(--text-muted, #585f73)' }}>
+            <span style={{ fontSize: '12px', color: 'var(--text-muted, #929283)' }}>
               Showing latest {failedDeliveries.length}
             </span>
           )}
@@ -251,7 +251,7 @@ export function ClientDashboard({ onOpenDeliveryModal }) {
           <div style={{ overflowX: 'auto' }}>
             <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '13px', textAlign: 'left' }}>
               <thead>
-                <tr style={{ borderBottom: '1px solid var(--border-subtle, #1f232f)', color: 'var(--text-muted, #585f73)' }}>
+                <tr style={{ borderBottom: '1px solid var(--border-subtle, #292B23)', color: 'var(--text-muted, #929283)' }}>
                   <th style={{ padding: '10px 12px', fontWeight: 500 }}>Recipient</th>
                   <th style={{ padding: '10px 12px', fontWeight: 500 }}>Event / Subject</th>
                   <th style={{ padding: '10px 12px', fontWeight: 500 }}>Retries</th>
@@ -266,21 +266,21 @@ export function ClientDashboard({ onOpenDeliveryModal }) {
                     key={item.id}
                     onClick={() => onOpenDeliveryModal && onOpenDeliveryModal(item)}
                     style={{
-                      borderBottom: '1px solid var(--border-subtle, #1f232f)',
+                      borderBottom: '1px solid var(--border-subtle, #292B23)',
                       cursor: onOpenDeliveryModal ? 'pointer' : 'default',
                       transition: 'background-color 0.12s',
                     }}
                   >
-                    <td style={{ padding: '12px', color: '#ffffff', fontWeight: 500 }}>
-                      {item.recipient_email || item.recipient || '—'}
+                    <td style={{ padding: '12px', color: '#EAE9DE', fontWeight: 500 }}>
+                      {item.to_email || item.recipient_email || item.recipient || '—'}
                     </td>
-                    <td style={{ padding: '12px', color: 'var(--text-secondary, #8c93a7)' }}>
-                      <div style={{ fontWeight: 500, color: '#f1f3f9' }}>{item.event_type || 'default'}</div>
-                      <div style={{ fontSize: '11px', color: 'var(--text-muted, #585f73)', maxWidth: '240px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                    <td style={{ padding: '12px', color: 'var(--text-secondary, #929283)' }}>
+                      <div style={{ fontWeight: 500, color: '#EAE9DE' }}>{item.event_type || 'default'}</div>
+                      <div style={{ fontSize: '11px', color: 'var(--text-muted, #929283)', maxWidth: '240px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                         {item.rendered_subject || item.subject || '—'}
                       </div>
                     </td>
-                    <td style={{ padding: '12px', color: 'var(--text-secondary, #8c93a7)' }}>
+                    <td style={{ padding: '12px', color: 'var(--text-secondary, #929283)' }}>
                       {item.attempt_count ?? item.attempts ?? 0}
                     </td>
                     <td style={{ padding: '12px', color: '#f87171', maxWidth: '260px' }}>
@@ -288,7 +288,7 @@ export function ClientDashboard({ onOpenDeliveryModal }) {
                         {item.last_error || item.error || 'Max retries exhausted'}
                       </div>
                     </td>
-                    <td style={{ padding: '12px', color: 'var(--text-muted, #585f73)', whiteSpace: 'nowrap' }}>
+                    <td style={{ padding: '12px', color: 'var(--text-muted, #929283)', whiteSpace: 'nowrap' }}>
                       {formatRelative(item.updated_at || item.created_at)}
                     </td>
                     <td style={{ padding: '12px', textAlign: 'right' }}>

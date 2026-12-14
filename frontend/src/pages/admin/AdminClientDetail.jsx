@@ -182,7 +182,7 @@ export function AdminClientDetail({ clientId, client: initialClient, onBack }) {
             display: 'inline-flex',
             alignItems: 'center',
             gap: '6px',
-            color: 'var(--text-secondary, #8c93a7)',
+            color: 'var(--text-secondary, #929283)',
             fontSize: '13px',
             cursor: 'pointer',
             padding: 0,
@@ -197,7 +197,7 @@ export function AdminClientDetail({ clientId, client: initialClient, onBack }) {
       {/* Header following 11_admin_client_detail.png */}
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '16px' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '12px', flexWrap: 'wrap' }}>
-          <h1 style={{ fontSize: '24px', fontWeight: 700, color: '#ffffff', letterSpacing: '-0.02em', margin: 0 }}>
+          <h1 style={{ fontSize: '24px', fontWeight: 700, color: '#EAE9DE', letterSpacing: '-0.02em', margin: 0 }}>
             {client.name}
           </h1>
 
@@ -210,11 +210,11 @@ export function AdminClientDetail({ clientId, client: initialClient, onBack }) {
             title="Click to copy client ID"
             style={{
               padding: '4px 10px',
-              backgroundColor: 'var(--bg-surface-elevated, #18181a)',
-              border: '1px solid var(--border-subtle, #232325)',
+              backgroundColor: 'var(--bg-surface-elevated, #090A08)',
+              border: '1px solid var(--border-subtle, #292B23)',
               borderRadius: '9999px',
               fontSize: '11.5px',
-              color: 'var(--text-secondary, #9a9a9f)',
+              color: 'var(--text-secondary, #929283)',
               fontFamily: 'monospace',
               cursor: 'pointer',
               display: 'flex',
@@ -244,7 +244,7 @@ export function AdminClientDetail({ clientId, client: initialClient, onBack }) {
       </div>
 
       {/* Tabs Row: Overview, Usage, Activity (NO PAYMENTS) */}
-      <div style={{ borderBottom: '1px solid var(--border-subtle, #1f232f)', display: 'flex', gap: '24px' }}>
+      <div style={{ borderBottom: '1px solid var(--border-subtle, #292B23)', display: 'flex', gap: '24px' }}>
         {['Overview', 'Usage', 'Activity'].map((tab) => {
           const isActive = activeTab === tab
           return (
@@ -256,8 +256,8 @@ export function AdminClientDetail({ clientId, client: initialClient, onBack }) {
                 padding: '10px 4px',
                 fontSize: '13.5px',
                 fontWeight: isActive ? 600 : 500,
-                color: isActive ? '#ffffff' : 'var(--text-secondary, #8c93a7)',
-                borderBottom: isActive ? '2px solid #ffffff' : '2px solid transparent',
+                color: isActive ? '#EAE9DE' : 'var(--text-secondary, #929283)',
+                borderBottom: isActive ? '2px solid #A3A66B' : '2px solid transparent',
                 cursor: 'pointer',
                 transition: 'all 0.15s ease',
                 background: 'none',
@@ -285,8 +285,8 @@ export function AdminClientDetail({ clientId, client: initialClient, onBack }) {
             />
             <div
               style={{
-                backgroundColor: 'var(--bg-surface-card, #12141a)',
-                border: '1px solid var(--border-subtle, #1f232f)',
+                backgroundColor: 'var(--bg-surface-card, #11130F)',
+                border: '1px solid var(--border-subtle, #292B23)',
                 borderRadius: 'var(--radius-lg, 16px)',
                 padding: '20px 24px',
                 display: 'flex',
@@ -294,21 +294,21 @@ export function AdminClientDetail({ clientId, client: initialClient, onBack }) {
                 justifyContent: 'space-between',
               }}
             >
-              <div style={{ fontSize: '13px', fontWeight: 500, color: 'var(--text-secondary, #8c93a7)', marginBottom: '8px' }}>
+              <div style={{ fontSize: '13px', fontWeight: 500, color: 'var(--text-secondary, #929283)', marginBottom: '8px' }}>
                 Emails this month
               </div>
-              <div style={{ fontSize: '24px', fontWeight: 700, color: '#ffffff', lineHeight: 1.1 }}>
+              <div style={{ fontSize: '24px', fontWeight: 700, color: '#EAE9DE', lineHeight: 1.1 }}>
                 {sentThisMonth.toLocaleString()}
-                <span style={{ fontSize: '12px', fontWeight: 400, color: 'var(--text-muted, #585f73)', marginLeft: '6px' }}>
+                <span style={{ fontSize: '12px', fontWeight: 400, color: 'var(--text-muted, #929283)', marginLeft: '6px' }}>
                   / {monthlyLimit.toLocaleString()} ({monthlyPct}%)
                 </span>
               </div>
-              <div style={{ width: '100%', height: '6px', backgroundColor: '#1f1f23', borderRadius: '9999px', overflow: 'hidden', marginTop: '12px' }}>
+              <div style={{ width: '100%', height: '6px', backgroundColor: '#292B23', borderRadius: '9999px', overflow: 'hidden', marginTop: '12px' }}>
                 <div
                   style={{
                     width: `${monthlyPct}%`,
                     height: '100%',
-                    backgroundColor: monthlyPct > 90 ? '#ef4444' : '#3b82f6',
+                    backgroundColor: monthlyPct > 90 ? '#ef4444' : '#A3A66B',
                   }}
                 />
               </div>
@@ -332,24 +332,24 @@ export function AdminClientDetail({ clientId, client: initialClient, onBack }) {
           {/* Emails per day (last 14 days) Chart Card */}
           <div
             style={{
-              backgroundColor: 'var(--bg-surface-card, #12141a)',
-              border: '1px solid var(--border-subtle, #1f232f)',
+              backgroundColor: 'var(--bg-surface-card, #11130F)',
+              border: '1px solid var(--border-subtle, #292B23)',
               borderRadius: 'var(--radius-lg, 16px)',
               padding: '24px',
             }}
           >
             <div style={{ marginBottom: '16px' }}>
-              <h2 style={{ fontSize: '15px', fontWeight: 600, color: '#ffffff', margin: 0 }}>
+              <h2 style={{ fontSize: '15px', fontWeight: 600, color: '#EAE9DE', margin: 0 }}>
                 Emails per day (Last 14 days)
               </h2>
-              <p style={{ fontSize: '12px', color: 'var(--text-muted, #585f73)', margin: '2px 0 0 0' }}>
+              <p style={{ fontSize: '12px', color: 'var(--text-muted, #929283)', margin: '2px 0 0 0' }}>
                 Daily sent volume for {client.name}
               </p>
             </div>
             <BarChart
               data={dailySeries}
               height={200}
-              barColor="#3b82f6"
+              barColor="#A3A66B"
               unit="emails"
               emptyMessage="No emails dispatched in the last 14 days."
             />
@@ -358,17 +358,17 @@ export function AdminClientDetail({ clientId, client: initialClient, onBack }) {
           {/* Service Control Card */}
           <div
             style={{
-              backgroundColor: 'var(--bg-surface-card, #12141a)',
-              border: '1px solid var(--border-subtle, #1f232f)',
+              backgroundColor: 'var(--bg-surface-card, #11130F)',
+              border: '1px solid var(--border-subtle, #292B23)',
               borderRadius: 'var(--radius-lg, 16px)',
               padding: '24px',
             }}
           >
             <div style={{ marginBottom: '16px' }}>
-              <h2 style={{ fontSize: '15px', fontWeight: 600, color: '#ffffff', margin: 0 }}>
+              <h2 style={{ fontSize: '15px', fontWeight: 600, color: '#EAE9DE', margin: 0 }}>
                 Service Control
               </h2>
-              <p style={{ fontSize: '12px', color: 'var(--text-muted, #585f73)', margin: '2px 0 0 0' }}>
+              <p style={{ fontSize: '12px', color: 'var(--text-muted, #929283)', margin: '2px 0 0 0' }}>
                 Administrative overrides for client tenant operation, plan tier, and security credentials
               </p>
             </div>
@@ -376,7 +376,7 @@ export function AdminClientDetail({ clientId, client: initialClient, onBack }) {
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '24px' }}>
               {/* Change Plan Form */}
               <form onSubmit={handleChangePlan} style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
-                <label style={{ fontSize: '12.5px', fontWeight: 500, color: '#f1f3f9' }}>
+                <label style={{ fontSize: '12.5px', fontWeight: 500, color: '#EAE9DE' }}>
                   Assigned Subscription Plan
                 </label>
                 <div style={{ display: 'flex', gap: '8px' }}>
@@ -386,10 +386,10 @@ export function AdminClientDetail({ clientId, client: initialClient, onBack }) {
                     style={{
                       flex: 1,
                       padding: '8px 12px',
-                      backgroundColor: '#0f0f11',
-                      border: '1px solid var(--border-input, #232325)',
+                      backgroundColor: '#090A08',
+                      border: '1px solid var(--border-input, #292B23)',
                       borderRadius: '8px',
-                      color: '#ffffff',
+                      color: '#EAE9DE',
                       fontSize: '13px',
                       outline: 'none',
                     }}
@@ -413,7 +413,7 @@ export function AdminClientDetail({ clientId, client: initialClient, onBack }) {
 
               {/* Reset Keys */}
               <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
-                <label style={{ fontSize: '12.5px', fontWeight: 500, color: '#f1f3f9' }}>
+                <label style={{ fontSize: '12.5px', fontWeight: 500, color: '#EAE9DE' }}>
                   API Key Rotation & Revocation
                 </label>
                 <div>
@@ -427,7 +427,7 @@ export function AdminClientDetail({ clientId, client: initialClient, onBack }) {
                   >
                     Reset API keys
                   </button>
-                  <span style={{ fontSize: '12px', color: 'var(--text-muted, #585f73)', marginLeft: '12px' }}>
+                  <span style={{ fontSize: '12px', color: 'var(--text-muted, #929283)', marginLeft: '12px' }}>
                     Revokes all active keys immediately
                   </span>
                 </div>
@@ -448,17 +448,17 @@ export function AdminClientDetail({ clientId, client: initialClient, onBack }) {
           {/* Recent Failures Section */}
           <div
             style={{
-              backgroundColor: 'var(--bg-surface-card, #12141a)',
-              border: '1px solid var(--border-subtle, #1f232f)',
+              backgroundColor: 'var(--bg-surface-card, #11130F)',
+              border: '1px solid var(--border-subtle, #292B23)',
               borderRadius: 'var(--radius-lg, 16px)',
               padding: '24px',
             }}
           >
             <div style={{ marginBottom: '16px' }}>
-              <h2 style={{ fontSize: '15px', fontWeight: 600, color: '#ffffff', margin: 0 }}>
+              <h2 style={{ fontSize: '15px', fontWeight: 600, color: '#EAE9DE', margin: 0 }}>
                 Recent Failed Deliveries
               </h2>
-              <p style={{ fontSize: '12px', color: 'var(--text-muted, #585f73)', margin: '2px 0 0 0' }}>
+              <p style={{ fontSize: '12px', color: 'var(--text-muted, #929283)', margin: '2px 0 0 0' }}>
                 Deliveries from this client that failed and moved to the dead-letter queue
               </p>
             </div>
@@ -473,7 +473,7 @@ export function AdminClientDetail({ clientId, client: initialClient, onBack }) {
               <div style={{ overflowX: 'auto' }}>
                 <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '13px', textAlign: 'left' }}>
                   <thead>
-                    <tr style={{ borderBottom: '1px solid var(--border-subtle, #1f232f)', color: 'var(--text-muted, #585f73)' }}>
+                    <tr style={{ borderBottom: '1px solid var(--border-subtle, #292B23)', color: 'var(--text-muted, #929283)' }}>
                       <th style={{ padding: '8px 12px', fontWeight: 500 }}>Recipient</th>
                       <th style={{ padding: '8px 12px', fontWeight: 500 }}>Error Reason</th>
                       <th style={{ padding: '8px 12px', fontWeight: 500 }}>Attempts</th>
@@ -482,14 +482,14 @@ export function AdminClientDetail({ clientId, client: initialClient, onBack }) {
                   </thead>
                   <tbody>
                     {activityData.dead_deliveries.map((d) => (
-                      <tr key={d.id} style={{ borderBottom: '1px solid var(--border-subtle, #1f232f)' }}>
-                        <td style={{ padding: '10px 12px', color: '#ffffff', fontWeight: 500 }}>
+                      <tr key={d.id} style={{ borderBottom: '1px solid var(--border-subtle, #292B23)' }}>
+                        <td style={{ padding: '10px 12px', color: '#EAE9DE', fontWeight: 500 }}>
                           {d.to_email || d.recipient_email}
                         </td>
                         <td style={{ padding: '10px 12px', color: '#f87171' }}>
                           {d.last_error || 'Maximum retries exhausted'}
                         </td>
-                        <td style={{ padding: '10px 12px', color: 'var(--text-secondary, #8c93a7)' }}>
+                        <td style={{ padding: '10px 12px', color: 'var(--text-secondary, #929283)' }}>
                           {d.attempt_count ?? 0}
                         </td>
                         <td style={{ padding: '10px 12px', textAlign: 'right' }}>
@@ -513,17 +513,17 @@ export function AdminClientDetail({ clientId, client: initialClient, onBack }) {
           {/* Audit Log Rows for this client */}
           <div
             style={{
-              backgroundColor: 'var(--bg-surface-card, #12141a)',
-              border: '1px solid var(--border-subtle, #1f232f)',
+              backgroundColor: 'var(--bg-surface-card, #11130F)',
+              border: '1px solid var(--border-subtle, #292B23)',
               borderRadius: 'var(--radius-lg, 16px)',
               padding: '24px',
             }}
           >
             <div style={{ marginBottom: '16px' }}>
-              <h2 style={{ fontSize: '15px', fontWeight: 600, color: '#ffffff', margin: 0 }}>
+              <h2 style={{ fontSize: '15px', fontWeight: 600, color: '#EAE9DE', margin: 0 }}>
                 Audit History
               </h2>
-              <p style={{ fontSize: '12px', color: 'var(--text-muted, #585f73)', margin: '2px 0 0 0' }}>
+              <p style={{ fontSize: '12px', color: 'var(--text-muted, #929283)', margin: '2px 0 0 0' }}>
                 Administrative modifications and security events recorded for {client.name}
               </p>
             </div>
@@ -540,7 +540,7 @@ export function AdminClientDetail({ clientId, client: initialClient, onBack }) {
               <div style={{ overflowX: 'auto' }}>
                 <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '13px', textAlign: 'left' }}>
                   <thead>
-                    <tr style={{ borderBottom: '1px solid var(--border-subtle, #1f232f)', color: 'var(--text-muted, #585f73)' }}>
+                    <tr style={{ borderBottom: '1px solid var(--border-subtle, #292B23)', color: 'var(--text-muted, #929283)' }}>
                       <th style={{ padding: '8px 12px', fontWeight: 500 }}>Time</th>
                       <th style={{ padding: '8px 12px', fontWeight: 500 }}>Actor</th>
                       <th style={{ padding: '8px 12px', fontWeight: 500 }}>Action</th>
@@ -549,17 +549,17 @@ export function AdminClientDetail({ clientId, client: initialClient, onBack }) {
                   </thead>
                   <tbody>
                     {activityData.audit_logs.map((log) => (
-                      <tr key={log.id} style={{ borderBottom: '1px solid var(--border-subtle, #1f232f)' }}>
-                        <td style={{ padding: '10px 12px', color: 'var(--text-muted, #585f73)', whiteSpace: 'nowrap' }}>
+                      <tr key={log.id} style={{ borderBottom: '1px solid var(--border-subtle, #292B23)' }}>
+                        <td style={{ padding: '10px 12px', color: 'var(--text-muted, #929283)', whiteSpace: 'nowrap' }}>
                           {formatDateTime(log.created_at)}
                         </td>
-                        <td style={{ padding: '10px 12px', color: '#ffffff', fontWeight: 500 }}>
+                        <td style={{ padding: '10px 12px', color: '#EAE9DE', fontWeight: 500 }}>
                           {log.actor_email}
                         </td>
                         <td style={{ padding: '10px 12px' }}>
                           <span className="badge badge-gray">{log.action}</span>
                         </td>
-                        <td style={{ padding: '10px 12px', color: 'var(--text-secondary, #8c93a7)' }}>
+                        <td style={{ padding: '10px 12px', color: 'var(--text-secondary, #929283)' }}>
                           {log.detail}
                         </td>
                       </tr>
@@ -595,19 +595,19 @@ export function AdminClientDetail({ clientId, client: initialClient, onBack }) {
         >
           <div
             style={{
-              backgroundColor: 'var(--bg-surface-card, #141415)',
-              border: '1px solid var(--border-subtle, #232325)',
+              backgroundColor: 'var(--bg-surface-card, #11130F)',
+              border: '1px solid var(--border-subtle, #292B23)',
               borderRadius: '16px',
               width: '100%',
               maxWidth: '520px',
               padding: '24px',
-              boxShadow: '0 20px 40px rgba(0,0,0,0.6)',
+              boxShadow: '0 20px 40px rgba(0,0,0,0.75)',
             }}
             onClick={(e) => e.stopPropagation()}
           >
             {!newKeyData ? (
               <div>
-                <h3 style={{ fontSize: '17px', fontWeight: 600, color: '#ffffff', margin: 0 }}>
+                <h3 style={{ fontSize: '17px', fontWeight: 600, color: '#EAE9DE', margin: 0 }}>
                   Reset API Keys for {client.name}?
                 </h3>
                 <p style={{ fontSize: '13px', color: '#f87171', margin: '12px 0 20px 0', lineHeight: 1.5 }}>
@@ -625,7 +625,7 @@ export function AdminClientDetail({ clientId, client: initialClient, onBack }) {
                   <button
                     type="button"
                     className="btn-primary"
-                    style={{ backgroundColor: '#ef4444', color: '#ffffff', borderColor: '#ef4444' }}
+                    style={{ backgroundColor: '#ef4444', color: '#000000', borderColor: '#ef4444' }}
                     onClick={handleResetKeys}
                     disabled={resettingKeys}
                   >
@@ -635,7 +635,7 @@ export function AdminClientDetail({ clientId, client: initialClient, onBack }) {
               </div>
             ) : (
               <div>
-                <h3 style={{ fontSize: '17px', fontWeight: 600, color: '#ffffff', margin: 0 }}>
+                <h3 style={{ fontSize: '17px', fontWeight: 600, color: '#EAE9DE', margin: 0 }}>
                   New API Key Generated
                 </h3>
                 <p style={{ fontSize: '13px', color: '#fbbf24', margin: '8px 0 16px 0' }}>
@@ -645,12 +645,12 @@ export function AdminClientDetail({ clientId, client: initialClient, onBack }) {
                 <div style={{ position: 'relative', marginBottom: '20px' }}>
                   <div
                     style={{
-                      backgroundColor: '#0b0b0c',
-                      border: '1px solid var(--border-subtle, #232325)',
+                      backgroundColor: '#090A08',
+                      border: '1px solid var(--border-subtle, #292B23)',
                       borderRadius: '8px',
                       padding: '12px',
                       fontSize: '12.5px',
-                      color: '#ffffff',
+                      color: '#EAE9DE',
                       fontFamily: 'monospace',
                       wordBreak: 'break-all',
                     }}

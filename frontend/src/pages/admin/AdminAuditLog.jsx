@@ -64,10 +64,10 @@ export function AdminAuditLog() {
     <div style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
       {/* Header */}
       <div>
-        <h1 style={{ fontSize: '22px', fontWeight: 700, color: '#ffffff', letterSpacing: '-0.02em', margin: 0 }}>
+        <h1 style={{ fontSize: '22px', fontWeight: 700, color: '#EAE9DE', letterSpacing: '-0.02em', margin: 0 }}>
           Platform Audit Log
         </h1>
-        <p style={{ fontSize: '13px', color: 'var(--text-muted, #585f73)', margin: '4px 0 0 0' }}>
+        <p style={{ fontSize: '13px', color: 'var(--text-muted, #929283)', margin: '4px 0 0 0' }}>
           Immutable event log of security actions, tenant status changes, and administrative overrides
         </p>
       </div>
@@ -75,8 +75,8 @@ export function AdminAuditLog() {
       {/* Main Table Card */}
       <div
         style={{
-          backgroundColor: 'var(--bg-surface-card, #12141a)',
-          border: '1px solid var(--border-subtle, #1f232f)',
+          backgroundColor: 'var(--bg-surface-card, #11130F)',
+          border: '1px solid var(--border-subtle, #292B23)',
           borderRadius: 'var(--radius-lg, 16px)',
           padding: '24px',
         }}
@@ -99,10 +99,10 @@ export function AdminAuditLog() {
               onChange={(e) => setActionFilter(e.target.value)}
               style={{
                 padding: '6px 12px',
-                backgroundColor: '#0f0f11',
-                border: '1px solid var(--border-input, #232325)',
+                backgroundColor: '#090A08',
+                border: '1px solid var(--border-input, #292B23)',
                 borderRadius: 'var(--radius-full, 9999px)',
-                color: '#ffffff',
+                color: '#EAE9DE',
                 fontSize: '12.5px',
                 outline: 'none',
               }}
@@ -120,10 +120,10 @@ export function AdminAuditLog() {
               onChange={(e) => setSelectedClientId(e.target.value)}
               style={{
                 padding: '6px 12px',
-                backgroundColor: '#0f0f11',
-                border: '1px solid var(--border-input, #232325)',
+                backgroundColor: '#090A08',
+                border: '1px solid var(--border-input, #292B23)',
                 borderRadius: 'var(--radius-full, 9999px)',
-                color: '#ffffff',
+                color: '#EAE9DE',
                 fontSize: '12.5px',
                 outline: 'none',
               }}
@@ -147,10 +147,10 @@ export function AdminAuditLog() {
               style={{
                 width: '100%',
                 padding: '7px 14px',
-                backgroundColor: '#0f0f11',
-                border: '1px solid var(--border-input, #232325)',
+                backgroundColor: '#090A08',
+                border: '1px solid var(--border-input, #292B23)',
                 borderRadius: 'var(--radius-full, 9999px)',
-                color: '#ffffff',
+                color: '#EAE9DE',
                 fontSize: '12.5px',
                 outline: 'none',
               }}
@@ -172,7 +172,7 @@ export function AdminAuditLog() {
           <div style={{ overflowX: 'auto' }}>
             <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '13px', textAlign: 'left' }}>
               <thead>
-                <tr style={{ borderBottom: '1px solid var(--border-subtle, #1f232f)', color: 'var(--text-muted, #585f73)' }}>
+                <tr style={{ borderBottom: '1px solid var(--border-subtle, #292B23)', color: 'var(--text-muted, #929283)' }}>
                   <th style={{ padding: '10px 12px', fontWeight: 500 }}>Timestamp</th>
                   <th style={{ padding: '10px 12px', fontWeight: 500 }}>Actor</th>
                   <th style={{ padding: '10px 12px', fontWeight: 500 }}>Action</th>
@@ -182,11 +182,11 @@ export function AdminAuditLog() {
               </thead>
               <tbody>
                 {logs.map((log) => (
-                  <tr key={log.id} style={{ borderBottom: '1px solid var(--border-subtle, #1f232f)' }}>
-                    <td style={{ padding: '12px', color: 'var(--text-muted, #585f73)', whiteSpace: 'nowrap' }}>
+                  <tr key={log.id} style={{ borderBottom: '1px solid var(--border-subtle, #292B23)' }}>
+                    <td style={{ padding: '12px', color: 'var(--text-muted, #929283)', whiteSpace: 'nowrap' }}>
                       {formatDateTime(log.created_at || log.at)}
                     </td>
-                    <td style={{ padding: '12px', color: '#ffffff', fontWeight: 500 }}>
+                    <td style={{ padding: '12px', color: '#EAE9DE', fontWeight: 500 }}>
                       {log.actor_email}
                     </td>
                     <td style={{ padding: '12px' }}>
@@ -194,10 +194,10 @@ export function AdminAuditLog() {
                         {log.action}
                       </span>
                     </td>
-                    <td style={{ padding: '12px', color: 'var(--text-secondary, #8c93a7)' }}>
+                    <td style={{ padding: '12px', color: 'var(--text-secondary, #929283)' }}>
                       {log.client_name || log.client_id || '—'}
                     </td>
-                    <td style={{ padding: '12px', color: '#f1f3f9' }}>
+                    <td style={{ padding: '12px', color: '#EAE9DE' }}>
                       <span style={{ maxWidth: '380px', display: 'inline-block', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                         {log.detail || '—'}
                       </span>

@@ -141,10 +141,10 @@ export function ClientRecipients() {
       {/* Header */}
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '12px' }}>
         <div>
-          <h1 style={{ fontSize: '22px', fontWeight: 700, color: '#ffffff', letterSpacing: '-0.02em', margin: 0 }}>
+          <h1 style={{ fontSize: '22px', fontWeight: 700, color: '#EAE9DE', letterSpacing: '-0.02em', margin: 0 }}>
             Recipients
           </h1>
-          <p style={{ fontSize: '13px', color: 'var(--text-muted, #585f73)', margin: '4px 0 0 0' }}>
+          <p style={{ fontSize: '13px', color: 'var(--text-muted, #929283)', margin: '4px 0 0 0' }}>
             Audience directory and granular channel unsubscribe/opt-out preferences
           </p>
         </div>
@@ -160,8 +160,8 @@ export function ClientRecipients() {
       {/* Main Table Card */}
       <div
         style={{
-          backgroundColor: 'var(--bg-surface-card, #12141a)',
-          border: '1px solid var(--border-subtle, #1f232f)',
+          backgroundColor: 'var(--bg-surface-card, #11130F)',
+          border: '1px solid var(--border-subtle, #292B23)',
           borderRadius: 'var(--radius-lg, 16px)',
           padding: '24px',
         }}
@@ -179,10 +179,10 @@ export function ClientRecipients() {
             style={{
               width: '100%',
               padding: '7px 14px',
-              backgroundColor: '#0f0f11',
-              border: '1px solid var(--border-input, #232325)',
+              backgroundColor: '#090A08',
+              border: '1px solid var(--border-input, #292B23)',
               borderRadius: 'var(--radius-full, 9999px)',
-              color: '#ffffff',
+              color: '#EAE9DE',
               fontSize: '12.5px',
               outline: 'none',
             }}
@@ -204,7 +204,7 @@ export function ClientRecipients() {
           <div style={{ overflowX: 'auto' }}>
             <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '13px', textAlign: 'left' }}>
               <thead>
-                <tr style={{ borderBottom: '1px solid var(--border-subtle, #1f232f)', color: 'var(--text-muted, #585f73)' }}>
+                <tr style={{ borderBottom: '1px solid var(--border-subtle, #292B23)', color: 'var(--text-muted, #929283)' }}>
                   <th style={{ padding: '10px 12px', fontWeight: 500 }}>Recipient Email</th>
                   <th style={{ padding: '10px 12px', fontWeight: 500 }}>Name</th>
                   <th style={{ padding: '10px 12px', fontWeight: 500 }}>External ID</th>
@@ -218,15 +218,15 @@ export function ClientRecipients() {
                   return (
                     <tr
                       key={r.external_id}
-                      style={{ borderBottom: '1px solid var(--border-subtle, #1f232f)' }}
+                      style={{ borderBottom: '1px solid var(--border-subtle, #292B23)' }}
                     >
-                      <td style={{ padding: '12px', fontWeight: 600, color: '#ffffff' }}>
+                      <td style={{ padding: '12px', fontWeight: 600, color: '#EAE9DE' }}>
                         {r.email}
                       </td>
-                      <td style={{ padding: '12px', color: 'var(--text-secondary, #8c93a7)' }}>
+                      <td style={{ padding: '12px', color: 'var(--text-secondary, #929283)' }}>
                         {r.name || '—'}
                       </td>
-                      <td style={{ padding: '12px', color: 'var(--text-muted, #585f73)', fontFamily: 'monospace' }}>
+                      <td style={{ padding: '12px', color: 'var(--text-muted, #929283)', fontFamily: 'monospace' }}>
                         {r.external_id}
                       </td>
                       <td style={{ padding: '12px' }}>
@@ -287,9 +287,9 @@ export function ClientRecipients() {
               justifyContent: 'space-between',
               marginTop: '20px',
               paddingTop: '16px',
-              borderTop: '1px solid var(--border-subtle, #1f232f)',
+              borderTop: '1px solid var(--border-subtle, #292B23)',
               fontSize: '12.5px',
-              color: 'var(--text-muted, #585f73)',
+              color: 'var(--text-muted, #929283)',
             }}
           >
             <div>Page {page + 1}</div>
@@ -338,18 +338,18 @@ export function ClientRecipients() {
         >
           <div
             style={{
-              backgroundColor: 'var(--bg-surface-card, #141415)',
-              border: '1px solid var(--border-subtle, #232325)',
+              backgroundColor: 'var(--bg-surface-card, #11130F)',
+              border: '1px solid var(--border-subtle, #292B23)',
               borderRadius: '16px',
               width: '100%',
               maxWidth: '480px',
               padding: '24px',
-              boxShadow: '0 20px 40px rgba(0,0,0,0.6)',
+              boxShadow: '0 20px 40px rgba(0,0,0,0.75)',
             }}
             onClick={(e) => e.stopPropagation()}
           >
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '20px' }}>
-              <h2 style={{ fontSize: '17px', fontWeight: 600, color: 'var(--text-main, #ececec)', margin: 0 }}>
+              <h2 style={{ fontSize: '17px', fontWeight: 600, color: 'var(--text-main, #EAE9DE)', margin: 0 }}>
                 {editingItem ? 'Edit Recipient' : 'Add Recipient'}
               </h2>
               <button
@@ -357,7 +357,7 @@ export function ClientRecipients() {
                 style={{
                   background: 'none',
                   border: 'none',
-                  color: 'var(--text-secondary, #9a9a9f)',
+                  color: 'var(--text-secondary, #929283)',
                   fontSize: '20px',
                   cursor: 'pointer',
                   lineHeight: 1,
@@ -369,7 +369,7 @@ export function ClientRecipients() {
 
             <form onSubmit={handleSaveRecipient} style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
               <div>
-                <label style={{ display: 'block', fontSize: '12.5px', fontWeight: 500, color: '#f1f3f9', marginBottom: '6px' }}>
+                <label style={{ display: 'block', fontSize: '12.5px', fontWeight: 500, color: '#EAE9DE', marginBottom: '6px' }}>
                   External ID *
                 </label>
                 <input
@@ -382,10 +382,10 @@ export function ClientRecipients() {
                   style={{
                     width: '100%',
                     padding: '8px 12px',
-                    backgroundColor: editingItem ? '#0b0b0c' : '#0f0f11',
-                    border: '1px solid var(--border-input, #232325)',
+                    backgroundColor: editingItem ? '#000000' : '#090A08',
+                    border: '1px solid var(--border-input, #292B23)',
                     borderRadius: '8px',
-                    color: '#ffffff',
+                    color: '#EAE9DE',
                     fontSize: '13px',
                     outline: 'none',
                     fontFamily: 'monospace',
@@ -394,7 +394,7 @@ export function ClientRecipients() {
               </div>
 
               <div>
-                <label style={{ display: 'block', fontSize: '12.5px', fontWeight: 500, color: '#f1f3f9', marginBottom: '6px' }}>
+                <label style={{ display: 'block', fontSize: '12.5px', fontWeight: 500, color: '#EAE9DE', marginBottom: '6px' }}>
                   Email Address *
                 </label>
                 <input
@@ -406,10 +406,10 @@ export function ClientRecipients() {
                   style={{
                     width: '100%',
                     padding: '8px 12px',
-                    backgroundColor: '#0f0f11',
-                    border: '1px solid var(--border-input, #232325)',
+                    backgroundColor: '#090A08',
+                    border: '1px solid var(--border-input, #292B23)',
                     borderRadius: '8px',
-                    color: '#ffffff',
+                    color: '#EAE9DE',
                     fontSize: '13px',
                     outline: 'none',
                   }}
@@ -417,7 +417,7 @@ export function ClientRecipients() {
               </div>
 
               <div>
-                <label style={{ display: 'block', fontSize: '12.5px', fontWeight: 500, color: '#f1f3f9', marginBottom: '6px' }}>
+                <label style={{ display: 'block', fontSize: '12.5px', fontWeight: 500, color: '#EAE9DE', marginBottom: '6px' }}>
                   Full Name (optional)
                 </label>
                 <input
@@ -428,10 +428,10 @@ export function ClientRecipients() {
                   style={{
                     width: '100%',
                     padding: '8px 12px',
-                    backgroundColor: '#0f0f11',
-                    border: '1px solid var(--border-input, #232325)',
+                    backgroundColor: '#090A08',
+                    border: '1px solid var(--border-input, #292B23)',
                     borderRadius: '8px',
-                    color: '#ffffff',
+                    color: '#EAE9DE',
                     fontSize: '13px',
                     outline: 'none',
                   }}
@@ -495,22 +495,22 @@ export function ClientRecipients() {
         >
           <div
             style={{
-              backgroundColor: 'var(--bg-surface-card, #141415)',
-              border: '1px solid var(--border-subtle, #232325)',
+              backgroundColor: 'var(--bg-surface-card, #11130F)',
+              border: '1px solid var(--border-subtle, #292B23)',
               borderRadius: '16px',
               width: '100%',
               maxWidth: '520px',
               padding: '24px',
-              boxShadow: '0 20px 40px rgba(0,0,0,0.6)',
+              boxShadow: '0 20px 40px rgba(0,0,0,0.75)',
             }}
             onClick={(e) => e.stopPropagation()}
           >
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '16px' }}>
               <div>
-                <h2 style={{ fontSize: '17px', fontWeight: 600, color: 'var(--text-main, #ececec)', margin: 0 }}>
+                <h2 style={{ fontSize: '17px', fontWeight: 600, color: 'var(--text-main, #EAE9DE)', margin: 0 }}>
                   Opt-out Preferences
                 </h2>
-                <div style={{ fontSize: '12px', color: 'var(--text-secondary, #9a9a9f)', marginTop: '2px' }}>
+                <div style={{ fontSize: '12px', color: 'var(--text-secondary, #929283)', marginTop: '2px' }}>
                   {prefRecipient.email} ({prefRecipient.external_id})
                 </div>
               </div>
@@ -519,7 +519,7 @@ export function ClientRecipients() {
                 style={{
                   background: 'none',
                   border: 'none',
-                  color: 'var(--text-secondary, #9a9a9f)',
+                  color: 'var(--text-secondary, #929283)',
                   fontSize: '20px',
                   cursor: 'pointer',
                   lineHeight: 1,
@@ -529,12 +529,12 @@ export function ClientRecipients() {
               </button>
             </div>
 
-            <p style={{ fontSize: '13px', color: 'var(--text-muted, #71717a)', lineHeight: 1.5, marginBottom: '20px' }}>
+            <p style={{ fontSize: '13px', color: 'var(--text-muted, #929283)', lineHeight: 1.5, marginBottom: '20px' }}>
               Toggle event types this recipient wishes to unsubscribe from. Deliveries configured with &quot;Respect Opt-outs&quot; will be skipped automatically for this recipient.
             </p>
 
             {eventTypes.length === 0 ? (
-              <div style={{ color: 'var(--text-secondary, #9a9a9f)', fontSize: '13px', textAlign: 'center', padding: '20px' }}>
+              <div style={{ color: 'var(--text-secondary, #929283)', fontSize: '13px', textAlign: 'center', padding: '20px' }}>
                 No event types configured yet.
               </div>
             ) : (
@@ -549,13 +549,13 @@ export function ClientRecipients() {
                         alignItems: 'center',
                         justifyContent: 'space-between',
                         padding: '10px 14px',
-                        backgroundColor: 'var(--bg-surface-elevated, #18181a)',
+                        backgroundColor: 'var(--bg-surface-elevated, #090A08)',
                         borderRadius: '8px',
-                        border: '1px solid var(--border-subtle, #232325)',
+                        border: '1px solid var(--border-subtle, #292B23)',
                       }}
                     >
                       <div>
-                        <div style={{ fontSize: '13px', fontWeight: 500, color: '#ffffff' }}>
+                        <div style={{ fontSize: '13px', fontWeight: 500, color: '#EAE9DE' }}>
                           {et.event_type}
                         </div>
                         <div style={{ fontSize: '11px', color: isOptedOut ? '#f87171' : '#34d399' }}>

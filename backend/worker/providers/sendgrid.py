@@ -148,12 +148,13 @@ class SendgridEmailProvider(BaseEmailProvider):
                 provider_response="202 Accepted",
             )
 
-        # 2. 401 or 403 = TEMPORARY with loud log line "SendGrid rejected the API key"
+        # 2. 401 or 403 = TEMPORARY with SendGrid's actual error detail
         if status_code in (401, 403):
-            logger.error("SendGrid rejected the API key")
+            error_msg = self._extract_error(response)
+            logger.error("SendGrid rejected request (status %s): %s", status_code, error_msg)
             return ProviderResult(
                 outcome=ProviderOutcome.TEMPORARY_ERROR,
-                error_message=f"SendGrid rejected the API key (status {status_code})",
+                error_message=f"SendGrid error ({status_code}): {error_msg}" if error_msg else f"SendGrid rejected the API key (status {status_code})",
             )
 
         # 3. 429 or 5xx = TEMPORARY

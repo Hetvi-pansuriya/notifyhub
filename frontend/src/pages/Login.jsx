@@ -108,7 +108,7 @@ export function Login() {
 
         <div style={{ marginTop: '24px', fontSize: '13px', color: 'var(--color-muted)' }}>
           Don't have an account?{' '}
-          <Link to="/signup" style={{ color: '#ffffff', fontWeight: 500, textDecoration: 'underline' }}>
+          <Link to="/signup" style={{ color: '#A3A66B', fontWeight: 500, textDecoration: 'underline' }}>
             Sign up
           </Link>
         </div>

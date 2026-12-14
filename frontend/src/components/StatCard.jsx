@@ -16,8 +16,8 @@ export function StatCard({
     green: { bg: 'rgba(16, 185, 129, 0.12)', text: '#34d399' },
     orange: { bg: 'rgba(245, 158, 11, 0.12)', text: '#fbbf24' },
     red: { bg: 'rgba(239, 68, 68, 0.12)', text: '#f87171' },
-    blue: { bg: 'rgba(59, 130, 246, 0.12)', text: '#60a5fa' },
-    gray: { bg: 'rgba(107, 114, 128, 0.12)', text: '#9ca3af' },
+    blue: { bg: 'rgba(163, 166, 107, 0.14)', text: '#A3A66B' },
+    gray: { bg: 'rgba(146, 146, 131, 0.14)', text: '#929283' },
   }
 
   const badgeTheme = badgeStyles[badgeType] || badgeStyles.gray
@@ -26,8 +26,8 @@ export function StatCard({
     <div
       onClick={onClick}
       style={{
-        backgroundColor: 'var(--bg-surface-card, #12141a)',
-        border: '1px solid var(--border-subtle, #1f232f)',
+        backgroundColor: 'var(--bg-surface-card, #11130F)',
+        border: '1px solid var(--border-subtle, #292B23)',
         borderRadius: 'var(--radius-lg, 16px)',
         padding: '20px 24px',
         display: 'flex',
@@ -38,18 +38,18 @@ export function StatCard({
       }}
     >
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '12px' }}>
-        <span style={{ fontSize: '13px', fontWeight: 500, color: 'var(--text-secondary, #8c93a7)' }}>
+        <span style={{ fontSize: '13px', fontWeight: 500, color: 'var(--text-secondary, #929283)' }}>
           {title}
         </span>
         {icon && (
-          <span style={{ color: 'var(--text-muted, #585f73)', display: 'flex' }}>
+          <span style={{ color: 'var(--text-muted, #929283)', display: 'flex' }}>
             {icon}
           </span>
         )}
       </div>
 
       <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', gap: '8px' }}>
-        <div style={{ fontSize: '28px', fontWeight: 700, color: '#ffffff', letterSpacing: '-0.02em', lineHeight: 1.1 }}>
+        <div style={{ fontSize: '28px', fontWeight: 700, color: '#EAE9DE', letterSpacing: '-0.02em', lineHeight: 1.1 }}>
           {value !== undefined && value !== null ? value.toLocaleString?.() ?? value : '-'}
         </div>
         {badge && (
@@ -69,7 +69,7 @@ export function StatCard({
       </div>
 
       {subtext && (
-        <div style={{ marginTop: '8px', fontSize: '12px', color: 'var(--text-muted, #585f73)' }}>
+        <div style={{ marginTop: '8px', fontSize: '12px', color: 'var(--text-muted, #929283)' }}>
           {subtext}
         </div>
       )}

@@ -8,8 +8,8 @@ import { formatTime, formatDate } from '../utils/date'
 export function LineChart({
   data = [],
   height = 220,
-  strokeColor = '#3b82f6',
-  fillColor = 'rgba(59, 130, 246, 0.15)',
+  strokeColor = '#A3A66B',
+  fillColor = 'rgba(163, 166, 107, 0.16)',
   unit = 'requests',
   emptyMessage = 'No request activity recorded for this period.',
 }) {
@@ -31,9 +31,9 @@ export function LineChart({
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
-          color: 'var(--text-muted, #71717a)',
+          color: 'var(--text-muted, #929283)',
           fontSize: '13px',
-          border: '1px dashed var(--border-subtle, #232325)',
+          border: '1px dashed var(--border-subtle, #292B23)',
           borderRadius: 'var(--radius-md, 12px)',
         }}
       >
@@ -158,14 +158,14 @@ export function LineChart({
                 y1={y}
                 x2={width - paddingX}
                 y2={y}
-                stroke="#232325"
+                stroke="#292B23"
                 strokeWidth="1"
                 strokeDasharray={i === 0 ? 'none' : '3 3'}
               />
               <text
                 x={paddingX - 10}
                 y={y + 4}
-                fill="#71717a"
+                fill="#929283"
                 fontSize="11"
                 textAnchor="end"
                 fontFamily="sans-serif"
@@ -205,7 +205,7 @@ export function LineChart({
                 key={idx}
                 x={getX(idx)}
                 y={height - 8}
-                fill="#585f73"
+                fill="#929283"
                 fontSize="10"
                 textAnchor={idx === 0 ? 'start' : idx === pointsData.length - 1 ? 'end' : 'middle'}
                 fontFamily="sans-serif"
@@ -238,7 +238,7 @@ export function LineChart({
             y1={paddingY}
             x2={activePoint.x}
             y2={height - paddingY}
-            stroke="rgba(255, 255, 255, 0.25)"
+            stroke="rgba(234, 233, 222, 0.25)"
             strokeWidth="1"
             strokeDasharray="2 2"
           />
@@ -252,7 +252,7 @@ export function LineChart({
               cy={activePoint.y}
               r="6"
               fill={strokeColor}
-              stroke="#ffffff"
+              stroke="#EAE9DE"
               strokeWidth="2.5"
             />
           </g>
@@ -268,20 +268,20 @@ export function LineChart({
             top: `${Math.max(8, (activePoint.y / height) * 100 - 24)}%`,
             transform: 'translate(-50%, -100%)',
             pointerEvents: 'none',
-            backgroundColor: '#18181a',
-            border: '1px solid #232325',
+            backgroundColor: '#11130F',
+            border: '1px solid #292B23',
             borderRadius: '6px',
             padding: '6px 10px',
             fontSize: '11px',
-            color: '#ffffff',
-            boxShadow: '0 4px 12px rgba(0,0,0,0.5)',
+            color: '#EAE9DE',
+            boxShadow: '0 4px 12px rgba(0,0,0,0.6)',
             whiteSpace: 'nowrap',
             zIndex: 10,
           }}
         >
-          <div style={{ color: '#8c93a7', marginBottom: '2px' }}>{tooltipTimeLabel}</div>
+          <div style={{ color: '#929283', marginBottom: '2px' }}>{tooltipTimeLabel}</div>
           <div style={{ fontWeight: 600 }}>
-            {activeData.value.toLocaleString()} <span style={{ color: '#8c93a7', fontWeight: 400 }}>{unit}</span>
+            {activeData.value.toLocaleString()} <span style={{ color: '#929283', fontWeight: 400 }}>{unit}</span>
           </div>
         </div>
       )}

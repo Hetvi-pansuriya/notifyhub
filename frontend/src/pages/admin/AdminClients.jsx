@@ -69,10 +69,10 @@ export function AdminClients({ onSelectClient }) {
     <div style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
       {/* Header */}
       <div>
-        <h1 style={{ fontSize: '22px', fontWeight: 700, color: '#ffffff', letterSpacing: '-0.02em', margin: 0 }}>
+        <h1 style={{ fontSize: '22px', fontWeight: 700, color: '#EAE9DE', letterSpacing: '-0.02em', margin: 0 }}>
           Client Tenants
         </h1>
-        <p style={{ fontSize: '13px', color: 'var(--text-muted, #585f73)', margin: '4px 0 0 0' }}>
+        <p style={{ fontSize: '13px', color: 'var(--text-muted, #929283)', margin: '4px 0 0 0' }}>
           Registered tenant organizations, plan assignments, usage quotas, and service controls
         </p>
       </div>
@@ -80,8 +80,8 @@ export function AdminClients({ onSelectClient }) {
       {/* Main Table Card */}
       <div
         style={{
-          backgroundColor: 'var(--bg-surface-card, #12141a)',
-          border: '1px solid var(--border-subtle, #1f232f)',
+          backgroundColor: 'var(--bg-surface-card, #11130F)',
+          border: '1px solid var(--border-subtle, #292B23)',
           borderRadius: 'var(--radius-lg, 16px)',
           padding: '24px',
         }}
@@ -124,10 +124,10 @@ export function AdminClients({ onSelectClient }) {
               style={{
                 width: '100%',
                 padding: '7px 14px',
-                backgroundColor: '#0f0f11',
-                border: '1px solid var(--border-input, #232325)',
+                backgroundColor: '#090A08',
+                border: '1px solid var(--border-input, #292B23)',
                 borderRadius: 'var(--radius-full, 9999px)',
-                color: '#ffffff',
+                color: '#EAE9DE',
                 fontSize: '12.5px',
                 outline: 'none',
               }}
@@ -148,7 +148,7 @@ export function AdminClients({ onSelectClient }) {
           <div style={{ overflowX: 'auto' }}>
             <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '13px', textAlign: 'left' }}>
               <thead>
-                <tr style={{ borderBottom: '1px solid var(--border-subtle, #1f232f)', color: 'var(--text-muted, #585f73)' }}>
+                <tr style={{ borderBottom: '1px solid var(--border-subtle, #292B23)', color: 'var(--text-muted, #929283)' }}>
                   <th style={{ padding: '10px 12px', fontWeight: 500 }}>Client</th>
                   <th style={{ padding: '10px 12px', fontWeight: 500 }}>Plan</th>
                   <th style={{ padding: '10px 12px', fontWeight: 500 }}>Usage (Monthly)</th>
@@ -169,33 +169,33 @@ export function AdminClients({ onSelectClient }) {
                       key={c.id}
                       onClick={() => onSelectClient && onSelectClient(c)}
                       style={{
-                        borderBottom: '1px solid var(--border-subtle, #1f232f)',
+                        borderBottom: '1px solid var(--border-subtle, #292B23)',
                         cursor: 'pointer',
                         transition: 'background-color 0.12s',
                       }}
                     >
                       <td style={{ padding: '12px' }}>
-                        <div style={{ fontWeight: 600, color: '#ffffff' }}>{c.name}</div>
-                        <div style={{ fontSize: '11px', color: 'var(--text-muted, #585f73)', fontFamily: 'monospace' }}>
+                        <div style={{ fontWeight: 600, color: '#EAE9DE' }}>{c.name}</div>
+                        <div style={{ fontSize: '11px', color: 'var(--text-muted, #929283)', fontFamily: 'monospace' }}>
                           {c.id}
                         </div>
                       </td>
-                      <td style={{ padding: '12px', color: 'var(--text-secondary, #8c93a7)' }}>
+                      <td style={{ padding: '12px', color: 'var(--text-secondary, #929283)' }}>
                         {c.plan_name || 'Starter'}
                       </td>
                       <td style={{ padding: '12px', minWidth: '180px' }}>
                         <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '11.5px', marginBottom: '4px' }}>
-                          <span style={{ color: '#ffffff', fontWeight: 500 }}>
+                          <span style={{ color: '#EAE9DE', fontWeight: 500 }}>
                             {sent.toLocaleString()} / {limit.toLocaleString()} sent
                           </span>
-                          <span style={{ color: 'var(--text-muted, #585f73)' }}>{pct}%</span>
+                          <span style={{ color: 'var(--text-muted, #929283)' }}>{pct}%</span>
                         </div>
-                        <div style={{ width: '100%', height: '5px', backgroundColor: '#1f1f23', borderRadius: '9999px', overflow: 'hidden' }}>
+                        <div style={{ width: '100%', height: '5px', backgroundColor: '#292B23', borderRadius: '9999px', overflow: 'hidden' }}>
                           <div
                             style={{
                               width: `${pct}%`,
                               height: '100%',
-                              backgroundColor: pct > 90 ? '#ef4444' : pct > 75 ? '#f59e0b' : '#3b82f6',
+                              backgroundColor: pct > 90 ? '#ef4444' : pct > 75 ? '#f59e0b' : '#A3A66B',
                             }}
                           />
                         </div>
@@ -209,7 +209,7 @@ export function AdminClients({ onSelectClient }) {
                         {c.failed_now > 0 ? (
                           <span style={{ color: '#f87171', fontWeight: 600 }}>{c.failed_now}</span>
                         ) : (
-                          <span style={{ color: 'var(--text-muted, #585f73)' }}>0</span>
+                          <span style={{ color: 'var(--text-muted, #929283)' }}>0</span>
                         )}
                       </td>
                       <td style={{ padding: '12px', textAlign: 'right' }}>

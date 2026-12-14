@@ -9,12 +9,12 @@ export function Topbar() {
     <header
       style={{
         height: '60px',
-        borderBottom: '1px solid var(--border-subtle, #1f232f)',
+        borderBottom: '1px solid var(--border-subtle, #292B23)',
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'space-between',
         padding: '0 32px',
-        backgroundColor: 'var(--bg-root, #0a0b0e)',
+        backgroundColor: 'var(--bg-root, #000000)',
         position: 'sticky',
         top: 0,
         zIndex: 100,
@@ -28,10 +28,10 @@ export function Topbar() {
           style={{
             width: '100%',
             padding: '8px 16px 8px 36px',
-            backgroundColor: 'var(--bg-surface-card, #12141a)',
-            border: '1px solid var(--border-subtle, #1f232f)',
+            backgroundColor: 'var(--bg-surface-card, #11130F)',
+            border: '1px solid var(--border-subtle, #292B23)',
             borderRadius: 'var(--radius-full, 9999px)',
-            color: 'var(--text-main, #f1f3f9)',
+            color: 'var(--text-main, #EAE9DE)',
             fontSize: '13px',
             fontFamily: 'inherit',
             outline: 'none',
@@ -42,7 +42,7 @@ export function Topbar() {
           height="15"
           viewBox="0 0 24 24"
           fill="none"
-          stroke="var(--text-muted, #585f73)"
+          stroke="var(--text-muted, #929283)"
           strokeWidth="2"
           strokeLinecap="round"
           strokeLinejoin="round"
@@ -66,14 +66,14 @@ export function Topbar() {
             width: '32px',
             height: '32px',
             borderRadius: '50%',
-            backgroundColor: 'var(--bg-surface-card, #12141a)',
-            border: '1px solid var(--border-subtle, #1f232f)',
+            backgroundColor: 'var(--bg-surface-card, #11130F)',
+            border: '1px solid var(--border-subtle, #292B23)',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
             fontSize: '13px',
             fontWeight: 600,
-            color: '#ffffff',
+            color: '#EAE9DE',
           }}
           title={user?.email || 'User'}
         >
